@@ -1,0 +1,34 @@
+{
+  "A": {
+    "exit_code": 0,
+    "wall_s": 307.99216999998316,
+    "engine_error_lines": 0,
+    "final_sha256": "2f05ec19bbb2a12a565c536453dbdb627842a748b1e8e43a075d3d1b90ab3aea",
+    "latest_rolling_sha256": "c71f3a140d183c12052b079dfa116cf8bc1f7b0c3b531b4ab6bc356c0a392417",
+    "latest_rolling_time_s": 86286.54527472323,
+    "latest_step": 79,
+    "domains": 9,
+    "configuration": "d41c18196f47cf7dfc2439d7577034ddf7b3f7f576a215c9a9afed811c6363c9",
+    "control_sha256": "f80af0c9a31b4e567fb31cc814262b49671a760389c87c2eb1025378e91e6952",
+    "source_differences": {
+      "particle/worker.py": "d0eb41f93d54a7e3f760d3bfa8abe25065d64a75c3a0ce5dee800970347f4ef9",
+      "particle/model/pilot_chc.py": "e606fddcd1508220fd79fc971f4996ac242c96376cc649906c9ca1937507ca4d"
+    }
+  },
+  "B": {
+    "exit_code": 0,
+    "wall_s": 324.4005509999115,
+    "engine_error_lines": 0,
+    "final_sha256": "8e441ef9316ebc412f092120664133d8725364309facb19c06ca8a454662fbac",
+    "latest_rolling_sha256": "8b383a0a020cba39d9750a2ebac6a63eb4eed5ecfd70dc573cb6231ac837099b",
+    "latest_rolling_time_s": 85745.76343306388,
+    "latest_step": 82,
+    "domains": 9,
+    "configuration": "d41c18196f47cf7dfc2439d7577034ddf7b3f7f576a215c9a9afed811c6363c9",
+    "control_sha256": "f80af0c9a31b4e567fb31cc814262b49671a760389c87c2eb1025378e91e6952",
+    "source_differences": {
+      "particle/worker.py": "d0eb41f93d54a7e3f760d3bfa8abe25065d64a75c3a0ce5dee800970347f4ef9",
+      "particle/model/pilot_chc.py": "e606fddcd1508220fd79fc971f4996ac242c96376cc649906c9ca1937507ca4d"
+    }
+  }
+}

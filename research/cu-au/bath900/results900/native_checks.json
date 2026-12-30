@@ -1,0 +1,34 @@
+{
+  "A": {
+    "exit_code": 0,
+    "wall_s": 143.34753639996052,
+    "engine_error_lines": 0,
+    "final_sha256": "1455d40a852f3d8db0ff80131170ceebdba660158039a07c073f7041429a308b",
+    "latest_rolling_sha256": "37c2388cea292df7ae687cdb4692455485082208167929b537b5c47903540fb8",
+    "latest_rolling_time_s": 85725.0,
+    "latest_step": 102,
+    "domains": 9,
+    "configuration": "35cb523a631525f32e3f63f6ec223faa2671ba3aba60f19e30f7e916153a710a",
+    "control_sha256": "3b1e8c9c4ee60e0a9ddee7e4add36ff37c241728afccaa8a0b86d0c5ec4d0834",
+    "source_differences": {
+      "particle/worker.py": "d0eb41f93d54a7e3f760d3bfa8abe25065d64a75c3a0ce5dee800970347f4ef9",
+      "particle/model/pilot_chc.py": "e606fddcd1508220fd79fc971f4996ac242c96376cc649906c9ca1937507ca4d"
+    }
+  },
+  "B": {
+    "exit_code": 0,
+    "wall_s": 158.84978809999302,
+    "engine_error_lines": 0,
+    "final_sha256": "c3215706788ca571c4a018155fd1e02354986339258454085b843d97d3b21677",
+    "latest_rolling_sha256": "087e1482472ee62e850d1b99a387a1982ddcf0bda56db5ac8b3b9ef8224cd7de",
+    "latest_rolling_time_s": 85500.0,
+    "latest_step": 100,
+    "domains": 9,
+    "configuration": "35cb523a631525f32e3f63f6ec223faa2671ba3aba60f19e30f7e916153a710a",
+    "control_sha256": "3b1e8c9c4ee60e0a9ddee7e4add36ff37c241728afccaa8a0b86d0c5ec4d0834",
+    "source_differences": {
+      "particle/worker.py": "d0eb41f93d54a7e3f760d3bfa8abe25065d64a75c3a0ce5dee800970347f4ef9",
+      "particle/model/pilot_chc.py": "e606fddcd1508220fd79fc971f4996ac242c96376cc649906c9ca1937507ca4d"
+    }
+  }
+}

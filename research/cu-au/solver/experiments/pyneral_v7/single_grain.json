@@ -1,0 +1,37 @@
+{
+  "experiment_id": "Pyneral-v7-single-grain-r1",
+  "source": "../../cases/hematite/single_grain.json",
+  "sha256": "0b13f57d8e5b1dfbf4b624d52af2b315d79cb650883cf41490136a2983f0277f",
+  "question": "Does a vessel initialized with one physical hematite grain and explicit finite reagent amounts use those inputs throughout an accepted path and hot restart?",
+  "design": "short uncalibrated engineering checks using the same kinetics, solver, phases, release law, nominal volumes, density and diffusivity as M1. Temperature and pressure do not rescale other inputs. No vapor phase, fugacity, mineral stability or temperature-dependent kinetic inference. The supplied label B is for output routing.",
+  "controls": {
+    "series": "B",
+    "hours": 2,
+    "interval_s": 3600,
+    "initial_radius_um": 50,
+    "temperature_C": 240,
+    "pressure_bar": 33,
+    "water_basis": "total liquid mass minus the anhydrous solute masses, initial pore liquid included",
+    "solver": "v6_stepcons",
+    "rtol": 0.000001,
+    "atol_mol": 1e-16,
+    "closure_mol": 1e-12
+  },
+  "cases": {
+    "one": {},
+    "radius": {
+      "initial_radius_um": 68.75
+    },
+    "dilute": {
+      "CuCl_fraction": 0.5
+    },
+    "cool": {
+      "temperature_C": 200
+    },
+    "pressure": {
+      "pressure_bar": 50
+    }
+  },
+  "parameter_basis": "Radius contrast corresponds to packaged 137.5 um sieve. CuCl is halved. 200 C is a tabulated Thermoddem LLNL node. 50 bar is a synthetic pressure contrast. Each change is applied independently.",
+  "checks": "Report accepted dt, failure cause and all rollbacks. Count exactly 1. Recompute initial Hem, liquid mass and Cu, Fe, S, Au, K, Na, Cl, P, C, N, H, O from feed. T and P in all raw cells must match at each accepted step. Keep original gates. Compare 1 h and 2 h accepted inventories with raw outputs, independent vessel audit. Check single-grain hot restart at 1 h by exact physical CSV and command digests. No claim of quantitation or agreement at larger times."
+}

@@ -1,0 +1,49 @@
+panel,plot,series,point,x_label,y_label,x,y
+a,1,Ccp,1,TAA release,Stock (µmol),0.8200000000000001,0.0
+a,1,Ccp,2,TAA release,Stock (µmol),1.82,0.4613330539406751
+a,1,Ccp,3,TAA release,Stock (µmol),2.82,0.0
+a,1,Ccp,4,TAA release,Stock (µmol),3.82,0.4610126287306954
+a,2,Bn,1,TAA release,Stock (µmol),0.94,0.020193815655467105
+a,2,Bn,2,TAA release,Stock (µmol),1.94,0.07801266951100749
+a,2,Bn,3,TAA release,Stock (µmol),2.94,0.007100786646042428
+a,2,Bn,4,TAA release,Stock (µmol),3.94,0.07807509628075081
+a,3,Py,1,TAA release,Stock (µmol),1.06,0.0
+a,3,Py,2,TAA release,Stock (µmol),2.06,0.38228752527960386
+a,3,Py,3,TAA release,Stock (µmol),3.06,0.0
+a,3,Py,4,TAA release,Stock (µmol),4.06,0.38251580546061087
+a,4,Cu metal,1,TAA release,Stock (µmol),1.18,0.0
+a,4,Cu metal,2,TAA release,Stock (µmol),2.18,0.0
+a,4,Cu metal,3,TAA release,Stock (µmol),3.18,0.6393699507723918
+a,4,Cu metal,4,TAA release,Stock (µmol),4.18,0.0
+b,1,Ccp,1,TAA release,Stock (µmol),0.8200000000000001,0.0
+b,1,Ccp,2,TAA release,Stock (µmol),1.82,3.44120531847335
+b,1,Ccp,3,TAA release,Stock (µmol),2.82,0.0003952964378730092
+b,1,Ccp,4,TAA release,Stock (µmol),3.82,3.4412565320578596
+b,2,Bn,1,TAA release,Stock (µmol),0.94,0.5709363388895186
+b,2,Bn,2,TAA release,Stock (µmol),1.94,0.5838923799094189
+b,2,Bn,3,TAA release,Stock (µmol),2.94,0.338682341962584
+b,2,Bn,4,TAA release,Stock (µmol),3.94,0.5837822531849449
+b,3,Py,1,TAA release,Stock (µmol),1.06,0.0
+b,3,Py,2,TAA release,Stock (µmol),2.06,2.9239681264443744
+b,3,Py,3,TAA release,Stock (µmol),3.06,0.0
+b,3,Py,4,TAA release,Stock (µmol),4.06,2.92517584705482
+b,4,Cu metal,1,TAA release,Stock (µmol),1.18,0.0
+b,4,Cu metal,2,TAA release,Stock (µmol),2.18,0.0
+b,4,Cu metal,3,TAA release,Stock (µmol),3.18,3.4106493182848823
+b,4,Cu metal,4,TAA release,Stock (µmol),4.18,0.0
+c,1,4 h,1,TAA release,Hem consumed (%),0.91,0.15098307550479584
+c,1,4 h,2,TAA release,Hem consumed (%),1.91,0.735923223549928
+c,1,4 h,3,TAA release,Hem consumed (%),2.91,0.0056809013422642884
+c,1,4 h,4,TAA release,Hem consumed (%),3.91,0.7359231128430621
+c,2,24 h,1,TAA release,Hem consumed (%),1.09,2.0709390563077523
+c,2,24 h,2,TAA release,Hem consumed (%),2.09,5.550011441376523
+c,2,24 h,3,TAA release,Hem consumed (%),3.09,0.3039039104533847
+c,2,24 h,4,TAA release,Hem consumed (%),4.09,5.550010732382383
+d,1,4 h,1,TAA release,Vessel Au in grains (%),0.91,0.4470482604015701
+d,1,4 h,2,TAA release,Vessel Au in grains (%),1.91,0.38346971229915827
+d,1,4 h,3,TAA release,Vessel Au in grains (%),2.91,0.4447581670333249
+d,1,4 h,4,TAA release,Vessel Au in grains (%),3.91,0.27580732722143175
+d,2,24 h,1,TAA release,Vessel Au in grains (%),1.09,2.6244136173261654
+d,2,24 h,2,TAA release,Vessel Au in grains (%),2.09,2.3653102843942935
+d,2,24 h,3,TAA release,Vessel Au in grains (%),3.09,2.6206615083121036
+d,2,24 h,4,TAA release,Vessel Au in grains (%),4.09,1.8265056847285523

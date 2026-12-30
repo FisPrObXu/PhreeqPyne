@@ -1,0 +1,8 @@
+# Pyneral v7, one synthetic hematite grain, 2 h, save at 1 h.
+ICDR
+    -config single_grain.json
+    -series B
+    -hours 2
+    -interval_s 3600
+    -output grain
+END

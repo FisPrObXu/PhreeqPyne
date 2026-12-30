@@ -1,0 +1,25 @@
+panel,plot,series,point,x_label,y_label,x,y
+a,1,4 d,1,Material shell in B,Chc deficit (log units),0.9299999999999999,4.81437104071
+a,1,4 d,2,Material shell in B,Chc deficit (log units),1.93,4.70021101054
+a,1,4 d,3,Material shell in B,Chc deficit (log units),2.93,4.42563643816
+a,1,4 d,4,Material shell in B,Chc deficit (log units),3.93,2.01451492982
+a,2,15 d,1,Material shell in B,Chc deficit (log units),1.07,4.79602982042
+a,2,15 d,2,Material shell in B,Chc deficit (log units),2.07,4.69567711506
+a,2,15 d,3,Material shell in B,Chc deficit (log units),3.07,4.45684548966
+a,2,15 d,4,Material shell in B,Chc deficit (log units),4.07,1.32190031493
+a,3,Ccp + Bn,1,Material shell in B,Chc deficit (log units),0.5,2.01451492525
+a,3,Ccp + Bn,2,Material shell in B,Chc deficit (log units),4.5,2.01451492525
+b,1,zero,1,Interior shell in B at 4 d,Rim minus interior (log units),0.5,0.0
+b,1,zero,2,Interior shell in B at 4 d,Rim minus interior (log units),3.5,0.0
+b,2,Cu(I),1,Interior shell in B at 4 d,Rim minus interior (log units),0.8200000000000001,2.56264843266
+b,2,Cu(I),2,Interior shell in B at 4 d,Rim minus interior (log units),1.82,2.49695232795
+b,2,Cu(I),3,Interior shell in B at 4 d,Rim minus interior (log units),2.82,2.31071141128
+b,3,HS(-),1,Interior shell in B at 4 d,Rim minus interior (log units),0.94,0.259818716494
+b,3,HS(-),2,Interior shell in B at 4 d,Rim minus interior (log units),1.94,0.207869188901
+b,3,HS(-),3,Interior shell in B at 4 d,Rim minus interior (log units),2.94,0.111903924329
+b,4,pH,1,Interior shell in B at 4 d,Rim minus interior (log units),1.06,-0.0226110382622
+b,4,pH,2,Interior shell in B at 4 d,Rim minus interior (log units),2.06,-0.0191254361257
+b,4,pH,3,Interior shell in B at 4 d,Rim minus interior (log units),3.06,-0.0114938272625
+b,5,Sum,1,Interior shell in B at 4 d,Rim minus interior (log units),1.18,2.79985611089
+b,5,Sum,2,Interior shell in B at 4 d,Rim minus interior (log units),2.18,2.68569608073
+b,5,Sum,3,Interior shell in B at 4 d,Rim minus interior (log units),3.18,2.41112150835

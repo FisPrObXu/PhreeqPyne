@@ -1,0 +1,68 @@
+panel,plot,series,point,x_label,y_label,x,y
+a,1,SI = 1,1,Accepted state,Rim gold SI,0.5,1.0
+a,1,SI = 1,2,Accepted state,Rim gold SI,2.5,1.0
+a,2,Saved,1,Accepted state,Rim gold SI,0.965,0.0
+a,2,Saved,2,Accepted state,Rim gold SI,1.965,2.3779765754782503
+a,3,No mineral source,1,Accepted state,Rim gold SI,1.035,2.040819550131168
+a,3,No mineral source,2,Accepted state,Rim gold SI,2.035,2.028074955566458
+a,4,Saved,1,Accepted state,Rim gold SI,0.965,1.7763568394002505e-15
+a,4,Saved,2,Accepted state,Rim gold SI,1.965,2.377666301706185
+a,5,No mineral source,1,Accepted state,Rim gold SI,1.035,2.042957307397055
+a,5,No mineral source,2,Accepted state,Rim gold SI,2.035,2.0285931502736183
+a,6,Saved,1,Accepted state,Rim gold SI,0.965,0.0
+a,6,Saved,2,Accepted state,Rim gold SI,1.965,2.222633182216226
+a,7,No mineral source,1,Accepted state,Rim gold SI,1.035,2.037055708529106
+a,7,No mineral source,2,Accepted state,Rim gold SI,2.035,2.030718404604178
+a,8,Saved,1,Accepted state,Rim gold SI,0.965,0.0
+a,8,Saved,2,Accepted state,Rim gold SI,1.965,2.8414760908800343
+a,9,No mineral source,1,Accepted state,Rim gold SI,1.035,3.651196459703364
+a,9,No mineral source,2,Accepted state,Rim gold SI,2.035,3.6329496541156754
+a,10,Saved,1,Accepted state,Rim gold SI,0.965,1.7763568394002505e-15
+a,10,Saved,2,Accepted state,Rim gold SI,1.965,2.306986410584555
+a,11,No mineral source,1,Accepted state,Rim gold SI,1.035,2.030685039088201
+a,11,No mineral source,2,Accepted state,Rim gold SI,2.035,2.019097781777532
+a,12,Saved,1,Accepted state,Rim gold SI,0.965,0.9422638253983173
+a,12,Saved,2,Accepted state,Rim gold SI,1.965,1.1818732703999029
+a,13,No mineral source,1,Accepted state,Rim gold SI,1.035,1.8405298748457675
+a,13,No mineral source,2,Accepted state,Rim gold SI,2.035,1.8142242117249907
+a,14,Saved,1,Accepted state,Rim gold SI,0.965,1.7763568394002505e-15
+a,14,Saved,2,Accepted state,Rim gold SI,1.965,2.1540769538397235
+a,15,No mineral source,1,Accepted state,Rim gold SI,1.035,2.0349677317665638
+a,15,No mineral source,2,Accepted state,Rim gold SI,2.035,2.0238423085938884
+a,16,Saved,1,Accepted state,Rim gold SI,0.965,0.0
+a,16,Saved,2,Accepted state,Rim gold SI,1.965,2.1544104970394944
+a,17,No mineral source,1,Accepted state,Rim gold SI,1.035,2.031525040003789
+a,17,No mineral source,2,Accepted state,Rim gold SI,2.035,2.025128365532815
+a,18,Saved,1,Accepted state,Rim gold SI,0.965,0.0
+a,18,Saved,2,Accepted state,Rim gold SI,1.965,2.8782022950488884
+a,19,No mineral source,1,Accepted state,Rim gold SI,1.035,3.6844644795614663
+a,19,No mineral source,2,Accepted state,Rim gold SI,2.035,3.6443018158056653
+b,1,Prior rate,1,Accepted interval,Net rate (% of prior),0.5,100.0
+b,1,Prior rate,2,Accepted interval,Net rate (% of prior),3.5,100.0
+b,2,Four shells,1,Accepted interval,Net rate (% of prior),1.0,100.0
+b,2,Four shells,2,Accepted interval,Net rate (% of prior),2.0,99.93551377466301
+b,2,Four shells,3,Accepted interval,Net rate (% of prior),3.0,99.80743462630119
+b,3,Four shells,1,Accepted interval,Net rate (% of prior),1.0,100.0
+b,3,Four shells,2,Accepted interval,Net rate (% of prior),2.0,99.91159125907618
+b,3,Four shells,3,Accepted interval,Net rate (% of prior),3.0,99.75862930101907
+b,4,Four shells,1,Accepted interval,Net rate (% of prior),1.0,100.0
+b,4,Four shells,2,Accepted interval,Net rate (% of prior),2.0,99.96086474617702
+b,4,Four shells,3,Accepted interval,Net rate (% of prior),3.0,99.89714120584888
+b,5,Eight shells,1,Accepted interval,Net rate (% of prior),1.0,100.0
+b,5,Eight shells,2,Accepted interval,Net rate (% of prior),2.0,99.84435742875192
+b,5,Eight shells,3,Accepted interval,Net rate (% of prior),3.0,99.61471679734028
+b,6,Four shells,1,Accepted interval,Net rate (% of prior),1.0,100.0
+b,6,Four shells,2,Accepted interval,Net rate (% of prior),2.0,99.90832010002592
+b,6,Four shells,3,Accepted interval,Net rate (% of prior),3.0,99.78069727094844
+b,7,Four shells,1,Accepted interval,Net rate (% of prior),1.0,100.0
+b,7,Four shells,2,Accepted interval,Net rate (% of prior),2.0,99.946191801035
+b,7,Four shells,3,Accepted interval,Net rate (% of prior),3.0,99.94156866597983
+b,8,Four shells,1,Accepted interval,Net rate (% of prior),1.0,100.0
+b,8,Four shells,2,Accepted interval,Net rate (% of prior),2.0,99.91455895313553
+b,8,Four shells,3,Accepted interval,Net rate (% of prior),3.0,99.83688621938727
+b,9,Four shells,1,Accepted interval,Net rate (% of prior),1.0,100.0
+b,9,Four shells,2,Accepted interval,Net rate (% of prior),2.0,99.95994965079117
+b,9,Four shells,3,Accepted interval,Net rate (% of prior),3.0,99.89636541961217
+b,10,Eight shells,1,Accepted interval,Net rate (% of prior),1.0,100.0
+b,10,Eight shells,2,Accepted interval,Net rate (% of prior),2.0,99.91464337855957
+b,10,Eight shells,3,Accepted interval,Net rate (% of prior),3.0,99.60993483168002

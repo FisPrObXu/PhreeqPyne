@@ -1,0 +1,143 @@
+panel,plot,series,point,x_label,y_label,x,y
+a,1,Same shell,1,Time (d),Fe in Ccp + Bn (µmol),4.0,5.038481269259427
+a,1,Same shell,2,Time (d),Fe in Ccp + Bn (µmol),9.0,11.0391670852354
+a,1,Same shell,3,Time (d),Fe in Ccp + Bn (µmol),15.0,17.76799487116462
+a,1,Same shell,4,Time (d),Fe in Ccp + Bn (µmol),20.0,22.982908346579617
+a,2,Whole grain,1,Time (d),Fe in Ccp + Bn (µmol),4.0,8.643926797993437
+a,2,Whole grain,2,Time (d),Fe in Ccp + Bn (µmol),9.0,18.96735475677593
+a,2,Whole grain,3,Time (d),Fe in Ccp + Bn (µmol),15.0,30.535388041755613
+a,2,Whole grain,4,Time (d),Fe in Ccp + Bn (µmol),20.0,39.50653559562609
+a,3,Required 1,1,Time (d),Fe in Ccp + Bn (µmol),3.77,7.051194724186165
+a,3,Required 1,2,Time (d),Fe in Ccp + Bn (µmol),4.23,7.051194724186165
+a,3,Required 1,3,Time (d),Fe in Ccp + Bn (µmol),4.0,7.051194724186165
+a,3,Required 1,4,Time (d),Fe in Ccp + Bn (µmol),4.0,12.349266006453648
+a,3,Required 1,5,Time (d),Fe in Ccp + Bn (µmol),3.77,12.349266006453648
+a,3,Required 1,6,Time (d),Fe in Ccp + Bn (µmol),4.23,12.349266006453648
+a,4,Required 2,1,Time (d),Fe in Ccp + Bn (µmol),8.77,11.321416048912065
+a,4,Required 2,2,Time (d),Fe in Ccp + Bn (µmol),9.23,11.321416048912065
+a,4,Required 2,3,Time (d),Fe in Ccp + Bn (µmol),9.0,11.321416048912065
+a,4,Required 2,4,Time (d),Fe in Ccp + Bn (µmol),9.0,14.628243409948542
+a,4,Required 2,5,Time (d),Fe in Ccp + Bn (µmol),8.77,14.628243409948542
+a,4,Required 2,6,Time (d),Fe in Ccp + Bn (µmol),9.23,14.628243409948542
+a,5,Required 3,1,Time (d),Fe in Ccp + Bn (µmol),14.77,20.992686839752924
+a,5,Required 3,2,Time (d),Fe in Ccp + Bn (µmol),15.23,20.992686839752924
+a,5,Required 3,3,Time (d),Fe in Ccp + Bn (µmol),15.0,20.992686839752924
+a,5,Required 3,4,Time (d),Fe in Ccp + Bn (µmol),15.0,23.365219046724683
+a,5,Required 3,5,Time (d),Fe in Ccp + Bn (µmol),14.77,23.365219046724683
+a,5,Required 3,6,Time (d),Fe in Ccp + Bn (µmol),15.23,23.365219046724683
+a,6,Required 4,1,Time (d),Fe in Ccp + Bn (µmol),19.77,31.841000785654543
+a,6,Required 4,2,Time (d),Fe in Ccp + Bn (µmol),20.23,31.841000785654543
+a,6,Required 4,3,Time (d),Fe in Ccp + Bn (µmol),20.0,31.841000785654543
+a,6,Required 4,4,Time (d),Fe in Ccp + Bn (µmol),20.0,35.325528541401525
+a,6,Required 4,5,Time (d),Fe in Ccp + Bn (µmol),19.77,35.325528541401525
+a,6,Required 4,6,Time (d),Fe in Ccp + Bn (µmol),20.23,35.325528541401525
+a,7,Required,1,Time (d),Fe in Ccp + Bn (µmol),4.0,9.342383407306729
+a,7,Required,2,Time (d),Fe in Ccp + Bn (µmol),9.0,12.895249939951322
+a,7,Required,3,Time (d),Fe in Ccp + Bn (µmol),15.0,22.15373230983323
+a,7,Required,4,Time (d),Fe in Ccp + Bn (µmol),20.0,33.54356188738794
+b,1,Required 1,1,Time (d),Relative recovery,3.77,0.01888607392562809
+b,1,Required 1,2,Time (d),Relative recovery,4.23,0.01888607392562809
+b,1,Required 1,3,Time (d),Relative recovery,4.0,0.01888607392562809
+b,1,Required 1,4,Time (d),Relative recovery,4.0,0.4091982683886087
+b,1,Required 1,5,Time (d),Relative recovery,3.77,0.4091982683886087
+b,1,Required 1,6,Time (d),Relative recovery,4.23,0.4091982683886087
+b,2,Required 2,1,Time (d),Relative recovery,8.77,0.47492674932809975
+b,2,Required 2,2,Time (d),Relative recovery,9.23,0.47492674932809975
+b,2,Required 2,3,Time (d),Relative recovery,9.0,0.47492674932809975
+b,2,Required 2,4,Time (d),Relative recovery,9.0,0.9349052646395778
+b,2,Required 2,5,Time (d),Relative recovery,8.77,0.9349052646395778
+b,2,Required 2,6,Time (d),Relative recovery,9.23,0.9349052646395778
+b,3,Required 3,1,Time (d),Relative recovery,14.77,0.48425771079276886
+b,3,Required 3,2,Time (d),Relative recovery,15.23,0.48425771079276886
+b,3,Required 3,3,Time (d),Relative recovery,15.0,0.48425771079276886
+b,3,Required 3,4,Time (d),Relative recovery,15.0,0.6451349514709116
+b,3,Required 3,5,Time (d),Relative recovery,14.77,0.6451349514709116
+b,3,Required 3,6,Time (d),Relative recovery,15.23,0.6451349514709116
+b,4,Required 4,1,Time (d),Relative recovery,19.77,0.3058216744667898
+b,4,Required 4,2,Time (d),Relative recovery,20.23,0.3058216744667898
+b,4,Required 4,3,Time (d),Relative recovery,20.0,0.3058216744667898
+b,4,Required 4,4,Time (d),Relative recovery,20.0,0.41769632401570445
+b,4,Required 4,5,Time (d),Relative recovery,19.77,0.41769632401570445
+b,4,Required 4,6,Time (d),Relative recovery,20.23,0.41769632401570445
+b,5,Bn relative to Ccp,1,Time (d),Relative recovery,4.0,0.16525314684924583
+b,5,Bn relative to Ccp,2,Time (d),Relative recovery,9.0,0.6640895115419917
+b,5,Bn relative to Ccp,3,Time (d),Relative recovery,15.0,0.5592735027943748
+b,5,Bn relative to Ccp,4,Time (d),Relative recovery,20.0,0.3586742203014792
+c,1,Model,1,Sampling day,Fe/Cu (mol/mol),0.88,0.6677853141608824
+c,1,Model,2,Sampling day,Fe/Cu (mol/mol),1.88,0.6792568105062329
+c,1,Model,3,Sampling day,Fe/Cu (mol/mol),2.88,0.6953860382544534
+c,1,Model,4,Sampling day,Fe/Cu (mol/mol),3.88,0.7054831125437258
+c,2,Sulfides 1,1,Sampling day,Fe/Cu (mol/mol),0.95,0.5447390389100643
+c,2,Sulfides 1,2,Sampling day,Fe/Cu (mol/mol),1.05,0.5447390389100643
+c,2,Sulfides 1,3,Sampling day,Fe/Cu (mol/mol),1.0,0.5447390389100643
+c,2,Sulfides 1,4,Sampling day,Fe/Cu (mol/mol),1.0,1.3890882031394698
+c,2,Sulfides 1,5,Sampling day,Fe/Cu (mol/mol),0.95,1.3890882031394698
+c,2,Sulfides 1,6,Sampling day,Fe/Cu (mol/mol),1.05,1.3890882031394698
+c,3,Sulfides 2,1,Sampling day,Fe/Cu (mol/mol),1.95,0.4789174390664398
+c,3,Sulfides 2,2,Sampling day,Fe/Cu (mol/mol),2.05,0.4789174390664398
+c,3,Sulfides 2,3,Sampling day,Fe/Cu (mol/mol),2.0,0.4789174390664398
+c,3,Sulfides 2,4,Sampling day,Fe/Cu (mol/mol),2.0,0.7914794217274074
+c,3,Sulfides 2,5,Sampling day,Fe/Cu (mol/mol),1.95,0.7914794217274074
+c,3,Sulfides 2,6,Sampling day,Fe/Cu (mol/mol),2.05,0.7914794217274074
+c,4,Sulfides 3,1,Sampling day,Fe/Cu (mol/mol),2.95,0.47806896569219537
+c,4,Sulfides 3,2,Sampling day,Fe/Cu (mol/mol),3.05,0.47806896569219537
+c,4,Sulfides 3,3,Sampling day,Fe/Cu (mol/mol),3.0,0.47806896569219537
+c,4,Sulfides 3,4,Sampling day,Fe/Cu (mol/mol),3.0,0.5722036113576926
+c,4,Sulfides 3,5,Sampling day,Fe/Cu (mol/mol),2.95,0.5722036113576926
+c,4,Sulfides 3,6,Sampling day,Fe/Cu (mol/mol),3.05,0.5722036113576926
+c,5,Sulfides 4,1,Sampling day,Fe/Cu (mol/mol),3.95,0.5685967659410611
+c,5,Sulfides 4,2,Sampling day,Fe/Cu (mol/mol),4.05,0.5685967659410611
+c,5,Sulfides 4,3,Sampling day,Fe/Cu (mol/mol),4.0,0.5685967659410611
+c,5,Sulfides 4,4,Sampling day,Fe/Cu (mol/mol),4.0,0.6738746013146475
+c,5,Sulfides 4,5,Sampling day,Fe/Cu (mol/mol),3.95,0.6738746013146475
+c,5,Sulfides 4,6,Sampling day,Fe/Cu (mol/mol),4.05,0.6738746013146475
+c,6,Sulfides,1,Sampling day,Fe/Cu (mol/mol),1.0,0.7217444925991572
+c,6,Sulfides,2,Sampling day,Fe/Cu (mol/mol),2.0,0.6276765328003414
+c,6,Sulfides,3,Sampling day,Fe/Cu (mol/mol),3.0,0.5045095929087082
+c,6,Sulfides,4,Sampling day,Fe/Cu (mol/mol),4.0,0.5990000419806385
+c,7,Including Mag 1,1,Sampling day,Fe/Cu (mol/mol),3.0700000000000003,0.5258682908366625
+c,7,Including Mag 1,2,Sampling day,Fe/Cu (mol/mol),3.17,0.5258682908366625
+c,7,Including Mag 1,3,Sampling day,Fe/Cu (mol/mol),3.12,0.5258682908366625
+c,7,Including Mag 1,4,Sampling day,Fe/Cu (mol/mol),3.12,0.7467694442902086
+c,7,Including Mag 1,5,Sampling day,Fe/Cu (mol/mol),3.0700000000000003,0.7467694442902086
+c,7,Including Mag 1,6,Sampling day,Fe/Cu (mol/mol),3.17,0.7467694442902086
+c,8,Including Mag 2,1,Sampling day,Fe/Cu (mol/mol),4.07,0.5835175807465004
+c,8,Including Mag 2,2,Sampling day,Fe/Cu (mol/mol),4.17,0.5835175807465004
+c,8,Including Mag 2,3,Sampling day,Fe/Cu (mol/mol),4.12,0.5835175807465004
+c,8,Including Mag 2,4,Sampling day,Fe/Cu (mol/mol),4.12,0.8233487775394835
+c,8,Including Mag 2,5,Sampling day,Fe/Cu (mol/mol),4.07,0.8233487775394835
+c,8,Including Mag 2,6,Sampling day,Fe/Cu (mol/mol),4.17,0.8233487775394835
+c,9,With Mag,1,Sampling day,Fe/Cu (mol/mol),3.12,0.6143446110535554
+c,9,With Mag,2,Sampling day,Fe/Cu (mol/mol),4.12,0.6796644339127953
+d,1,Model,1,Sampling day,S/Cu (mol/mol),0.88,1.6409470537836706
+d,1,Model,2,Sampling day,S/Cu (mol/mol),1.88,1.6608469043084904
+d,1,Model,3,Sampling day,S/Cu (mol/mol),2.88,1.6884557414167332
+d,1,Model,4,Sampling day,S/Cu (mol/mol),3.88,1.705758991722979
+d,2,Sulfides 1,1,Sampling day,S/Cu (mol/mol),0.95,1.3171085583650963
+d,2,Sulfides 1,2,Sampling day,S/Cu (mol/mol),1.05,1.3171085583650963
+d,2,Sulfides 1,3,Sampling day,S/Cu (mol/mol),1.0,1.3171085583650963
+d,2,Sulfides 1,4,Sampling day,S/Cu (mol/mol),1.0,2.815063024923158
+d,2,Sulfides 1,5,Sampling day,S/Cu (mol/mol),0.95,2.815063024923158
+d,2,Sulfides 1,6,Sampling day,S/Cu (mol/mol),1.05,2.815063024923158
+d,3,Sulfides 2,1,Sampling day,S/Cu (mol/mol),1.95,1.2551142270541806
+d,3,Sulfides 2,2,Sampling day,S/Cu (mol/mol),2.05,1.2551142270541806
+d,3,Sulfides 2,3,Sampling day,S/Cu (mol/mol),2.0,1.2551142270541806
+d,3,Sulfides 2,4,Sampling day,S/Cu (mol/mol),2.0,1.8210263241135245
+d,3,Sulfides 2,5,Sampling day,S/Cu (mol/mol),1.95,1.8210263241135245
+d,3,Sulfides 2,6,Sampling day,S/Cu (mol/mol),2.05,1.8210263241135245
+d,4,Sulfides 3,1,Sampling day,S/Cu (mol/mol),2.95,1.2171034485382932
+d,4,Sulfides 3,2,Sampling day,S/Cu (mol/mol),3.05,1.2171034485382932
+d,4,Sulfides 3,3,Sampling day,S/Cu (mol/mol),3.0,1.2171034485382932
+d,4,Sulfides 3,4,Sampling day,S/Cu (mol/mol),3.0,1.378357760154767
+d,4,Sulfides 3,5,Sampling day,S/Cu (mol/mol),2.95,1.378357760154767
+d,4,Sulfides 3,6,Sampling day,S/Cu (mol/mol),3.05,1.378357760154767
+d,5,Sulfides 4,1,Sampling day,S/Cu (mol/mol),3.95,1.3528951489115917
+d,5,Sulfides 4,2,Sampling day,S/Cu (mol/mol),4.05,1.3528951489115917
+d,5,Sulfides 4,3,Sampling day,S/Cu (mol/mol),4.0,1.3528951489115917
+d,5,Sulfides 4,4,Sampling day,S/Cu (mol/mol),4.0,1.5323385561641725
+d,5,Sulfides 4,5,Sampling day,S/Cu (mol/mol),3.95,1.5323385561641725
+d,5,Sulfides 4,6,Sampling day,S/Cu (mol/mol),4.05,1.5323385561641725
+d,6,Sulfides,1,Sampling day,S/Cu (mol/mol),1.0,1.582616738898736
+d,6,Sulfides,2,Sampling day,S/Cu (mol/mol),2.0,1.5244514317100453
+d,6,Sulfides,3,Sampling day,S/Cu (mol/mol),3.0,1.2567643893630622
+d,6,Sulfides,4,Sampling day,S/Cu (mol/mol),4.0,1.3985000629709579

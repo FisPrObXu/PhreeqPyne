@@ -1,0 +1,492 @@
+file,column,unit
+data/laser_summary.csv,series,category
+data/laser_summary.csv,day,day
+data/laser_summary.csv,min_ppm,ug per g
+data/laser_summary.csv,max_ppm,ug per g
+data/laser_summary.csv,mean_ppm,ug per g
+data/recovered.csv,series,category
+data/recovered.csv,day,day
+data/recovered.csv,Hem_wt_pct,wt%
+data/recovered.csv,Ccp_wt_pct,wt%
+data/recovered.csv,Bn_wt_pct,wt%
+data/recovered.csv,Py_wt_pct,wt%
+data/recovered.csv,Mag_wt_pct,wt%
+data/recovered.csv,sum_pct,wt%
+data/recovered.csv,reading_pp,percentage point
+data/recovered.csv,zero_means,category
+data/recovered.csv,R,mass ratio
+data/recovered.csv,low,mass ratio
+data/recovered.csv,high,mass ratio
+data/display_order.csv,panel,category
+data/display_order.csv,element,category
+data/display_order.csv,channel,category
+data/display_order.csv,dx_px,pixel
+data/display_order.csv,dy_px,pixel
+data/display_order.csv,x0_px,pixel
+data/display_order.csv,x1_px,pixel
+data/display_order.csv,upper_mean_8bit,8-bit display code
+data/display_order.csv,middle_mean_8bit,8-bit display code
+data/display_order.csv,lower_mean_8bit,8-bit display code
+data/display_order.csv,brightest_window,category
+data/display_order.csv,matches_visual_order,boolean
+data/history.csv,case,category
+data/history.csv,zone,category
+data/history.csv,step,index
+data/history.csv,day,day
+data/history.csv,hem_consumed_pct,%
+data/history.csv,Cu_in_Ccp_nmol,nmol per grain
+data/history.csv,Cu_in_Bn_nmol,nmol per grain
+data/history.csv,solid_Cu_nmol,nmol per grain
+data/screen.csv,group,category
+data/screen.csv,fluid,category
+data/screen.csv,day,day
+data/screen.csv,obs,wt%
+data/screen.csv,model,wt%
+data/screen.csv,delta_pp,percentage point
+data/screen.csv,observed_Ccp,wt%
+data/screen.csv,model_Ccp,wt%
+data/screen.csv,observed_Bn,wt%
+data/screen.csv,model_Bn,wt%
+data/screen_H3.csv,series,category
+data/screen_H3.csv,day,day
+data/screen_H3.csv,observed_Hem,wt%
+data/screen_H3.csv,model_Hem,wt%
+data/screen_H3.csv,observed_Ccp,wt%
+data/screen_H3.csv,model_Ccp,wt%
+data/outer_band.csv,case,category
+data/outer_band.csv,binning,category
+data/outer_band.csv,day,day
+data/outer_band.csv,low_um,um
+data/outer_band.csv,high_um,um
+data/outer_band.csv,Ccp_wt_pct,wt%
+data/sulfur_release.csv,group,category
+data/sulfur_release.csv,release_scenario,category
+data/sulfur_release.csv,source_version,category
+data/sulfur_release.csv,time_h,h
+data/sulfur_release.csv,particle_count,count
+data/sulfur_release.csv,bulk_pH,log10 unit
+data/sulfur_release.csv,bulk_pe,log10 unit
+data/sulfur_release.csv,Hem_conversion_pct,%
+data/sulfur_release.csv,Ccp_umol_vessel,umol per vessel
+data/sulfur_release.csv,Py_umol_vessel,umol per vessel
+data/sulfur_release.csv,Bn_umol_vessel,umol per vessel
+data/sulfur_release.csv,Chc_umol_vessel,umol per vessel
+data/sulfur_release.csv,Mag_umol_vessel,umol per vessel
+data/sulfur_release.csv,Cu0_umol_vessel,umol per vessel
+data/sulfur_release.csv,Au0_umol_vessel,umol per vessel
+data/sulfur_release.csv,Hem_umol_vessel,umol per vessel
+data/sulfur_release.csv,Au_bulk_aq_umol,umol per vessel
+data/sulfur_release.csv,Au_pore_aq_umol,umol per vessel
+data/sulfur_release.csv,Au_bulk_solid_umol,umol per vessel
+data/sulfur_release.csv,Au_particle_solid_umol,umol per vessel
+data/sulfur_release.csv,Au_modeled_total_umol,umol per vessel
+data/sulfur_release.csv,Au_particle_solid_pct,%
+data/composition_96.csv,group,category
+data/composition_96.csv,mode,category
+data/composition_96.csv,time_h,h
+data/composition_96.csv,Hem,wt%
+data/composition_96.csv,Ccp,wt%
+data/composition_96.csv,Bn,wt%
+data/composition_96.csv,Py,wt%
+data/composition_96.csv,Mag,wt%
+data/phase_96.csv,group,category
+data/phase_96.csv,mode,category
+data/phase_96.csv,time_s,s
+data/phase_96.csv,pH,log10 unit
+data/phase_96.csv,pe,log10 unit
+data/phase_96.csv,Hem_conversion_pct,%
+data/phase_96.csv,Hem_loss_umol,umol per vessel
+data/phase_96.csv,Hematite_umol,umol per vessel
+data/phase_96.csv,Chalcopyrite_alpha_umol,umol per vessel
+data/phase_96.csv,Bornite_alpha_umol,umol per vessel
+data/phase_96.csv,Pyrite_umol,umol per vessel
+data/phase_96.csv,Magnetite_umol,umol per vessel
+data/phase_96.csv,Chalcocite_alpha_umol,umol per vessel
+data/phase_96.csv,Au_element_umol,umol per vessel
+data/phase_96.csv,Cu_element_umol,umol per vessel
+data/phase_96.csv,Hematite_wtpct,wt%
+data/phase_96.csv,Chalcopyrite_alpha_wtpct,wt%
+data/phase_96.csv,Bornite_alpha_wtpct,wt%
+data/phase_96.csv,Pyrite_wtpct,wt%
+data/phase_96.csv,Magnetite_wtpct,wt%
+data/phase_96.csv,Au_inner_umol,umol per vessel
+data/phase_96.csv,Au_outer_umol,umol per vessel
+data/phase_96.csv,Au_inner_pct,%
+data/elements_96.csv,group,category
+data/elements_96.csv,mode,category
+data/elements_96.csv,time_h,h
+data/elements_96.csv,Fe_release_umol,umol per vessel
+data/elements_96.csv,sulfide_Fe_umol,umol per vessel
+data/elements_96.csv,sulfide_Cu_umol,umol per vessel
+data/elements_96.csv,sulfide_S_umol,umol per vessel
+data/elements_96.csv,Au_inner_umol,umol per vessel
+data/elements_96.csv,Au_inner_pct,%
+data/elements_96.csv,Au_total_umol,umol per vessel
+data/gold_96.csv,group,category
+data/gold_96.csv,mode,category
+data/gold_96.csv,time_h,h
+data/gold_96.csv,Au_total_umol,umol per vessel
+data/gold_96.csv,Au_inner_pct,%
+data/gold_96.csv,Au_inner_umol,umol per vessel
+data/floor_96.csv,group,category
+data/floor_96.csv,shell,index
+data/floor_96.csv,lower_bound_phi,dimensionless
+data/floor_96.csv,first_hit_after_s,s
+data/floor_96.csv,first_hit_at_s,s
+data/floor_96.csv,end_time_s,s
+data/floor_96.csv,end_porosity,dimensionless
+data/floor_96.csv,end_radius_um,um
+data/composition_216.csv,day,day
+data/composition_216.csv,group,category
+data/composition_216.csv,mode,category
+data/composition_216.csv,time_h,h
+data/composition_216.csv,Hem,wt%
+data/composition_216.csv,Ccp,wt%
+data/composition_216.csv,Bn,wt%
+data/composition_216.csv,Py,wt%
+data/composition_216.csv,Mag,wt%
+data/phase_216.csv,group,category
+data/phase_216.csv,mode,category
+data/phase_216.csv,time_s,s
+data/phase_216.csv,pH,log10 unit
+data/phase_216.csv,pe,log10 unit
+data/phase_216.csv,Hem_conversion_pct,%
+data/phase_216.csv,Hem_loss_umol,umol per vessel
+data/phase_216.csv,Hematite_umol,umol per vessel
+data/phase_216.csv,Chalcopyrite_alpha_umol,umol per vessel
+data/phase_216.csv,Bornite_alpha_umol,umol per vessel
+data/phase_216.csv,Pyrite_umol,umol per vessel
+data/phase_216.csv,Magnetite_umol,umol per vessel
+data/phase_216.csv,Chalcocite_alpha_umol,umol per vessel
+data/phase_216.csv,Au_element_umol,umol per vessel
+data/phase_216.csv,Cu_element_umol,umol per vessel
+data/phase_216.csv,Hematite_wtpct,wt%
+data/phase_216.csv,Chalcopyrite_alpha_wtpct,wt%
+data/phase_216.csv,Bornite_alpha_wtpct,wt%
+data/phase_216.csv,Pyrite_wtpct,wt%
+data/phase_216.csv,Magnetite_wtpct,wt%
+data/phase_216.csv,Au_inner_umol,umol per vessel
+data/phase_216.csv,Au_outer_umol,umol per vessel
+data/phase_216.csv,Au_inner_pct,%
+data/gold_216.csv,group,category
+data/gold_216.csv,mode,category
+data/gold_216.csv,time_h,h
+data/gold_216.csv,Au_total_umol,umol per vessel
+data/gold_216.csv,Au_inner_pct,%
+data/floor_216.csv,group,category
+data/floor_216.csv,shell,index
+data/floor_216.csv,lower_bound_phi,dimensionless
+data/floor_216.csv,first_hit_after_s,s
+data/floor_216.csv,first_hit_at_s,s
+data/floor_216.csv,end_time_s,s
+data/floor_216.csv,end_porosity,dimensionless
+data/floor_216.csv,end_radius_um,um
+data/xrd_proxy.csv,series,category
+data/xrd_proxy.csv,day,day
+data/xrd_proxy.csv,sulfide_Fe_per_Cu,mol/mol
+data/xrd_proxy.csv,marker,mol/mol
+data/ratio_path.csv,end_s,s
+data/ratio_path.csv,Bn,umol per vessel
+data/ratio_path.csv,Ccp,umol per vessel
+data/ratio_path.csv,Au0,umol per vessel
+data/ratio_path.csv,day,day
+data/ratio_path.csv,ratio,mass ratio
+data/ratio_path.csv,case,category
+data/rim_supply.csv,case,category
+data/rim_supply.csv,shell,index
+data/rim_supply.csv,lo,h
+data/rim_supply.csv,hi,h
+data/rim_supply.csv,H2S,mol per kg water
+data/rim_supply.csv,HS,mol per kg water
+data/rim_supply.csv,area_um2,um2 per grain
+data/rim_supply.csv,release,umol per vessel per day
+data/access_and_flux.csv,case,category
+data/access_and_flux.csv,lo,h
+data/access_and_flux.csv,hi,h
+data/access_and_flux.csv,cumulative_net,dimensionless
+data/access_and_flux.csv,cumulative_solid,dimensionless
+data/access_and_flux.csv,cumulative_random,dimensionless
+data/access_and_flux.csv,rim_gold_nmol,nmol per vessel
+data/access_and_flux.csv,Au_in_nmol,nmol per vessel
+data/access_and_flux.csv,Au_out_nmol,nmol per vessel
+data/growth.csv,case,category
+data/growth.csv,start_day,day
+data/growth.csv,end_day,day
+data/growth.csv,F_min_center,dimensionless
+data/growth.csv,F_min_best,dimensionless
+data/growth.csv,F_corner1,dimensionless
+data/growth.csv,F_corner2,dimensionless
+data/growth.csv,F_sim,dimensionless
+data/late_reference.csv,group,category
+data/late_reference.csv,day,day
+data/late_reference.csv,time_s,s
+data/late_reference.csv,pH,log10 unit
+data/late_reference.csv,pe,log10 unit
+data/late_reference.csv,Hem_conversion_pct,%
+data/late_reference.csv,Hem_loss_umol,umol per vessel
+data/late_reference.csv,Hematite_umol,umol per vessel
+data/late_reference.csv,Chalcopyrite_alpha_umol,umol per vessel
+data/late_reference.csv,Bornite_alpha_umol,umol per vessel
+data/late_reference.csv,Pyrite_umol,umol per vessel
+data/late_reference.csv,Magnetite_umol,umol per vessel
+data/late_reference.csv,Chalcocite_alpha_umol,umol per vessel
+data/late_reference.csv,Au_element_umol,umol per vessel
+data/late_reference.csv,Cu_element_umol,umol per vessel
+data/late_reference.csv,Hematite_wtpct,wt%
+data/late_reference.csv,Chalcopyrite_alpha_wtpct,wt%
+data/late_reference.csv,Bornite_alpha_wtpct,wt%
+data/late_reference.csv,Pyrite_wtpct,wt%
+data/late_reference.csv,Magnetite_wtpct,wt%
+data/late_reference.csv,Au_inner_umol,umol per vessel
+data/late_reference.csv,Au_outer_umol,umol per vessel
+data/late_reference.csv,Au_inner_pct,%
+data/late_reference.csv,Ccp_solid_Cu_umol,umol per vessel
+data/late_reference.csv,Bn_solid_Cu_umol,umol per vessel
+data/bath_strong.csv,h,h
+data/bath_strong.csv,step,index
+data/bath_strong.csv,bath_Cu_umol,umol per vessel
+data/bath_strong.csv,bath_Chc_umol,umol per vessel
+data/bath_strong.csv,Ccp,umol per vessel
+data/bath_strong.csv,dCcp,umol per vessel
+data/bath_strong.csv,Bn,umol per vessel
+data/bath_strong.csv,dBn,umol per vessel
+data/bath_strong.csv,Hem,umol per vessel
+data/bath_strong.csv,dHem,umol per vessel
+data/bath_strong.csv,Py,umol per vessel
+data/bath_strong.csv,dPy,umol per vessel
+data/bath_strong.csv,Au,umol per vessel
+data/bath_strong.csv,dAu,umol per vessel
+data/bath_strong.csv,in_Cu,umol per vessel
+data/bath_strong.csv,in_Fe,umol per vessel
+data/bath_strong.csv,in_S,umol per vessel
+data/bath_strong.csv,in_Au,umol per vessel
+data/bath_strong.csv,reverse,boolean
+data/bath_supply.csv,h,h
+data/bath_supply.csv,step,index
+data/bath_supply.csv,bath_Cu_umol,umol per vessel
+data/bath_supply.csv,bath_Chc_umol,umol per vessel
+data/bath_supply.csv,Ccp,umol per vessel
+data/bath_supply.csv,dCcp,umol per vessel
+data/bath_supply.csv,Bn,umol per vessel
+data/bath_supply.csv,dBn,umol per vessel
+data/bath_supply.csv,Hem,umol per vessel
+data/bath_supply.csv,dHem,umol per vessel
+data/bath_supply.csv,Py,umol per vessel
+data/bath_supply.csv,dPy,umol per vessel
+data/bath_supply.csv,Au,umol per vessel
+data/bath_supply.csv,dAu,umol per vessel
+data/bath_supply.csv,in_Cu,umol per vessel
+data/bath_supply.csv,in_Fe,umol per vessel
+data/bath_supply.csv,in_S,umol per vessel
+data/bath_supply.csv,in_Au,umol per vessel
+data/bath_supply.csv,reverse,boolean
+data/mechanism.csv,case,category
+data/mechanism.csv,G_ratio,dimensionless
+data/mechanism.csv,dC_ratio,dimensionless
+data/mechanism.csv,Cu_flux_ratio,dimensionless
+data/mechanism.csv,Fe_release,umol per vessel
+data/mechanism.csv,R,mass ratio
+data/mechanism.csv,R_equal_X,mol/mol
+data/mechanism.csv,X,mol/mol
+data/mechanism.csv,Fe_band,umol per vessel
+data/mechanism.csv,Fe_held,umol per vessel
+data/mechanism.csv,Py_band,umol per vessel
+data/mechanism.csv,Cu_to_next,umol per vessel
+data/mechanism.csv,outer_Ccp,umol per vessel
+data/mechanism.csv,outer_Bn,umol per vessel
+data/mechanism.csv,Au_interior,nmol per vessel
+data/mechanism.csv,Au_total,nmol per vessel
+data/mechanism.csv,Au_transport_nmol,nmol per vessel
+data/mechanism.csv,Au_to_bath_nmol,nmol per vessel
+data/observed_vs_model.csv,case,category
+data/observed_vs_model.csv,series,category
+data/observed_vs_model.csv,day,day
+data/observed_vs_model.csv,Bn,umol per vessel
+data/observed_vs_model.csv,Ccp,umol per vessel
+data/observed_vs_model.csv,ratio,mass ratio
+data/observed_vs_model.csv,bath_Chc,umol per vessel
+data/observed_vs_model.csv,particle_Cu,umol per vessel
+data/observed_vs_model.csv,R,mass ratio
+data/observed_vs_model.csv,low,mass ratio
+data/observed_vs_model.csv,high,mass ratio
+data/gold_scale.csv,scenario,category
+data/gold_scale.csv,assumed_Ccp_mg,mg per vessel
+data/gold_scale.csv,assumed_ppm,ug per g
+data/gold_scale.csv,one_pass_nmol,nmol per vessel
+data/gold_scale.csv,B9_15_rim_nmol,nmol per vessel
+data/gold_scale.csv,fraction_of_increment,dimensionless
+data/gold_scale.csv,equal_increment_ppm,ug per g
+data/progress.csv,case,category
+data/progress.csv,series,category
+data/progress.csv,n,count
+data/progress.csv,step,index
+data/progress.csv,h,h
+data/progress.csv,zone,category
+data/progress.csv,radius,um
+data/progress.csv,surface_phi,dimensionless
+data/progress.csv,Fe_release,umol per vessel
+data/progress.csv,Ccp,umol per vessel
+data/progress.csv,Bn,umol per vessel
+data/progress.csv,Py,umol per vessel
+data/progress.csv,Cu0,umol per vessel
+data/progress.csv,pairFe,umol per vessel
+data/progress.csv,pairCu,umol per vessel
+data/progress.csv,heldS,umol per vessel
+data/progress.csv,Au_nmol,nmol per vessel
+data/progress.csv,Au_aq_nmol,nmol per vessel
+data/progress.csv,Ccp_mg,mg per vessel
+data/progress.csv,Bn_mg,mg per vessel
+data/progress.csv,R,mass ratio
+data/progress.csv,X,mol/mol
+data/progress.csv,Cu_in,umol per vessel
+data/progress.csv,Cu_out,umol per vessel
+data/progress.csv,Cu_morph,umol per vessel
+data/progress.csv,Cu_res,umol per vessel
+data/progress.csv,Fe_in,umol per vessel
+data/progress.csv,Fe_out,umol per vessel
+data/progress.csv,Fe_morph,umol per vessel
+data/progress.csv,Fe_res,umol per vessel
+data/progress.csv,S_in,umol per vessel
+data/progress.csv,S_out,umol per vessel
+data/progress.csv,S_morph,umol per vessel
+data/progress.csv,S_res,umol per vessel
+data/progress.csv,Au_in,umol per vessel
+data/progress.csv,Au_out,umol per vessel
+data/progress.csv,Au_morph,umol per vessel
+data/progress.csv,Au_res,umol per vessel
+data/progress.csv,G_avg,m3 per s per grain
+data/progress.csv,Cu_dC_Gweighted,mol per m3
+data/progress.csv,path0_um,um
+data/progress.csv,target_Fe_umol,umol per vessel
+data/gates.csv,case,category
+data/gates.csv,series,category
+data/gates.csv,n,count
+data/gates.csv,accepted,count
+data/gates.csv,rejected,count
+data/gates.csv,rollback_equal,boolean
+data/gates.csv,hard_gates,boolean
+data/gates.csv,vessel_max,dimensionless
+data/gates.csv,local_flags,count
+data/gates.csv,local_max,dimensionless
+data/gates.csv,cumulative,dimensionless
+data/gates.csv,worst,category
+data/gates.csv,au_abs_nmol,nmol per vessel
+data/gates.csv,charge_mol,mol charge per vessel
+data/gates.csv,final_water_kg,kg per vessel
+data/gates.csv,electron_equiv_change_mol,mol charge per vessel
+data/gates.csv,Cu_max_error_umol,umol per vessel
+data/gates.csv,Cu_Fick_discrepancy_umol,umol per vessel
+data/gates.csv,Fe_max_error_umol,umol per vessel
+data/gates.csv,Fe_Fick_discrepancy_umol,umol per vessel
+data/gates.csv,S_max_error_umol,umol per vessel
+data/gates.csv,S_Fick_discrepancy_umol,umol per vessel
+data/gates.csv,Au_max_error_umol,umol per vessel
+data/gates.csv,Au_Fick_discrepancy_umol,umol per vessel
+data/fluid_initial.csv,case,category
+data/fluid_initial.csv,series,category
+data/fluid_initial.csv,nominal_mL,mL per vessel
+data/fluid_initial.csv,Au_feed_umol,umol per vessel
+data/fluid_initial.csv,Au_actual_umol,umol per vessel
+data/fluid_initial.csv,Cu_feed_umol,umol per vessel
+data/fluid_initial.csv,Cu_actual_umol,umol per vessel
+data/fluid_initial.csv,Na_feed_umol,umol per vessel
+data/fluid_initial.csv,Na_actual_umol,umol per vessel
+data/fluid_initial.csv,Cl_feed_umol,umol per vessel
+data/fluid_initial.csv,Cl_actual_umol,umol per vessel
+data/fluid_initial.csv,K_feed_umol,umol per vessel
+data/fluid_initial.csv,K_actual_umol,umol per vessel
+data/fluid_initial.csv,P_feed_umol,umol per vessel
+data/fluid_initial.csv,P_actual_umol,umol per vessel
+data/fluid_initial.csv,Fe_feed_umol,umol per vessel
+data/fluid_initial.csv,Fe_actual_umol,umol per vessel
+data/fluid_initial.csv,S_feed_umol,umol per vessel
+data/fluid_initial.csv,S_actual_umol,umol per vessel
+data/fluid_initial.csv,N_feed_umol,umol per vessel
+data/fluid_initial.csv,N_actual_umol,umol per vessel
+data/fluid_initial.csv,Acetate_feed_umol,umol per vessel
+data/fluid_initial.csv,Acetate_actual_umol,umol per vessel
+data/fluid_initial.csv,pore_S_umol,umol per vessel
+data/fluid_initial.csv,pore_Au_nmol,nmol per vessel
+data/fluid_initial.csv,pore_Cu_umol,umol per vessel
+data/fluid_initial.csv,pore_water_mg,mg per vessel
+data/fluid_initial.csv,water_g,g per vessel
+data/fluid_states.csv,case,category
+data/fluid_states.csv,time_h,h
+data/fluid_states.csv,region,category
+data/fluid_states.csv,shell,index
+data/fluid_states.csv,r0_low_um,um
+data/fluid_states.csv,r0_high_um,um
+data/fluid_states.csv,series,category
+data/fluid_states.csv,step,index
+data/fluid_states.csv,pH,log10 unit
+data/fluid_states.csv,pe,log10 unit
+data/fluid_states.csv,I_mol_kgw,mol per kg water
+data/fluid_states.csv,SI_Au,log10 unit
+data/fluid_states.csv,HS_mmol_kgw,mmol per kg water
+data/fluid_states.csv,H2S_mmol_kgw,mmol per kg water
+data/fluid_states.csv,Au_umol_kgw,umol per kg water
+data/fluid_states.csv,Cu_umol_kgw,umol per kg water
+data/fluid_states.csv,bis_umol_kgw,umol per kg water
+data/fluid_states.csv,mono_umol_kgw,umol per kg water
+data/fluid_states.csv,CuP_fraction,dimensionless
+data/fluid_states.csv,CuHS_pair_fraction,dimensionless
+data/fluid_bands.csv,case,category
+data/fluid_bands.csv,time_h,h
+data/fluid_bands.csv,r0_low_um,um
+data/fluid_bands.csv,r0_high_um,um
+data/fluid_bands.csv,A_water_kg,kg per vessel
+data/fluid_bands.csv,A_bis_nmol,nmol per vessel
+data/fluid_bands.csv,A_bis_umol_kgw,umol per kg water
+data/fluid_bands.csv,B_water_kg,kg per vessel
+data/fluid_bands.csv,B_bis_nmol,nmol per vessel
+data/fluid_bands.csv,B_bis_umol_kgw,umol per kg water
+data/fluid_bands.csv,ratio_B_A,dimensionless
+data/fluid_decomposition.csv,case,category
+data/fluid_decomposition.csv,time_h,h
+data/fluid_decomposition.csv,region,category
+data/fluid_decomposition.csv,shell,index
+data/fluid_decomposition.csv,r0_low_um,um
+data/fluid_decomposition.csv,r0_high_um,um
+data/fluid_decomposition.csv,A_bis_umol_kgw,umol per kg water
+data/fluid_decomposition.csv,B_bis_umol_kgw,umol per kg water
+data/fluid_decomposition.csv,ratio_B_A,dimensionless
+data/fluid_decomposition.csv,twice_dpH,log10 unit
+data/fluid_decomposition.csv,twice_dlog_H2S,log10 unit
+data/fluid_decomposition.csv,dpe,log10 unit
+data/fluid_decomposition.csv,dSI_Au,log10 unit
+data/fluid_decomposition.csv,dlog_activity,log10 unit
+data/fluid_decomposition.csv,gamma_term,log10 unit
+data/fluid_decomposition.csv,dlog_molality,log10 unit
+data/fluid_decomposition.csv,max_abs_log_error,log10 unit
+data/fluid_cu_field.csv,case,category
+data/fluid_cu_field.csv,series,category
+data/fluid_cu_field.csv,time_h,h
+data/fluid_cu_field.csv,log_a_Cu1_raw,log10 unit
+data/fluid_cu_field.csv,log_a_HS,log10 unit
+data/fluid_cu_field.csv,pH,log10 unit
+data/fluid_cu_field.csv,log_K_Chc,log10 unit
+data/fluid_cu_field.csv,SI_Chc_native,log10 unit
+data/fluid_cu_field.csv,SI_Chc_from_raw,log10 unit
+data/fluid_cu_field.csv,abs_error,log10 unit
+data/fluid_cu_field.csv,flagged,boolean
+data/fluid_checks.csv,case,category
+data/fluid_checks.csv,series,category
+data/fluid_checks.csv,region,category
+data/fluid_checks.csv,end_h,h
+data/fluid_checks.csv,positive_time_rows,count
+data/fluid_checks.csv,max_abs_bis_log_error,log10 unit
+data/fluid_checks.csv,max_abs_H2S_log_error,log10 unit
+data/fluid_checks.csv,max_abs_Au_master_minus_LA,log10 unit
+data/fluid_checks.csv,raw_Cu_SI_flags,count
+data/fluid_checks.csv,max_abs_raw_Cu_SI_error,log10 unit
+data/fluid_checks.csv,CuP_from6h_rows,count
+data/fluid_checks.csv,min_CuP_fraction,dimensionless
+data/fluid_checks.csv,max_CuP_fraction,dimensionless
+data/Sulfides.csv,series,category
+data/Sulfides.csv,row,index
+data/Sulfides.csv,h,h
+data/Sulfides.csv,Cu_per_Fe_molar,mol/mol
+data/InteriorAu.csv,series,category
+data/InteriorAu.csv,row,index
+data/InteriorAu.csv,h,h
+data/InteriorAu.csv,Au_nmol,nmol per vessel

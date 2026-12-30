@@ -1,0 +1,114 @@
+{
+  "A_off": {
+    "step_conservation_v6": 0.06097745656730631,
+    "step_conservation_v6_flagged": 0,
+    "step_conservation_regions_v6": 6.081926043434251,
+    "step_conservation_regions_v6_flagged": 18,
+    "max_cumulative_relative": 2.65989174199863e-07,
+    "cumulative_exceedances": 0,
+    "accepted": 78,
+    "rejected": 21,
+    "first_hour_steps_s": [
+      1800.0,
+      1800.0
+    ],
+    "initial_mol": {
+      "Na": 0.008274399999982893,
+      "Cl": 0.008256862029943534,
+      "K": 1.0153985379583624e-06,
+      "P": 0.0,
+      "Cu": 0.00025280000084469635,
+      "Fe": 0.0001252418733679369,
+      "S": 0.0025200000000000656,
+      "Au": 1.0153985185224147e-06,
+      "N": 0.0025200000007209494,
+      "Acetate": 0.004122400000001327,
+      "H": 0.8751389488745626,
+      "O": 0.4295333372471093
+    }
+  },
+  "A_on": {
+    "step_conservation_v6": 0.01519710145401631,
+    "step_conservation_v6_flagged": 0,
+    "step_conservation_regions_v6": 1.5277480201634646,
+    "step_conservation_regions_v6_flagged": 6,
+    "max_cumulative_relative": 1.470934816297037e-07,
+    "cumulative_exceedances": 0,
+    "accepted": 80,
+    "rejected": 23,
+    "first_hour_steps_s": [
+      1800.0,
+      1800.0
+    ],
+    "initial_mol": {
+      "Na": 0.008274399999982893,
+      "Cl": 0.008256862029943534,
+      "K": 1.0153985379583624e-06,
+      "P": 0.0,
+      "Cu": 0.00025280000084469635,
+      "Fe": 0.0001252418733679369,
+      "S": 0.0025200000000000656,
+      "Au": 1.0153985185224147e-06,
+      "N": 0.0025200000007209494,
+      "Acetate": 0.004122400000001327,
+      "H": 0.8751389488745626,
+      "O": 0.4295333372471093
+    }
+  },
+  "B_off": {
+    "step_conservation_v6": 0.09319194995939173,
+    "step_conservation_v6_flagged": 0,
+    "step_conservation_regions_v6": 2.501745104278516,
+    "step_conservation_regions_v6_flagged": 3,
+    "max_cumulative_relative": 1.553187649865398e-07,
+    "cumulative_exceedances": 0,
+    "accepted": 86,
+    "rejected": 24,
+    "first_hour_steps_s": [
+      1800.0,
+      1800.0
+    ],
+    "initial_mol": {
+      "Na": 0.010592000001579565,
+      "Cl": 0.0082568615940779,
+      "K": 1.015398518789618e-06,
+      "P": 0.0011999999999981145,
+      "Cu": 0.00025280000144206263,
+      "Fe": 0.00012524187336794424,
+      "S": 0.0025200000000004503,
+      "Au": 1.0153985187603971e-06,
+      "N": 0.0025200000000000135,
+      "Acetate": 0.002520000000000006,
+      "H": 0.8667896118818542,
+      "O": 0.4303186687632174
+    }
+  },
+  "B_on": {
+    "step_conservation_v6": 0.023575467588268322,
+    "step_conservation_v6_flagged": 0,
+    "step_conservation_regions_v6": 1.9878473894266324,
+    "step_conservation_regions_v6_flagged": 3,
+    "max_cumulative_relative": 2.8642132641214187e-07,
+    "cumulative_exceedances": 0,
+    "accepted": 83,
+    "rejected": 23,
+    "first_hour_steps_s": [
+      1800.0,
+      1800.0
+    ],
+    "initial_mol": {
+      "Na": 0.010592000001579565,
+      "Cl": 0.0082568615940779,
+      "K": 1.015398518789618e-06,
+      "P": 0.0011999999999981145,
+      "Cu": 0.00025280000144206263,
+      "Fe": 0.00012524187336794424,
+      "S": 0.0025200000000004503,
+      "Au": 1.0153985187603971e-06,
+      "N": 0.0025200000000000135,
+      "Acetate": 0.002520000000000006,
+      "H": 0.8667896118818542,
+      "O": 0.4303186687632174
+    }
+  }
+}

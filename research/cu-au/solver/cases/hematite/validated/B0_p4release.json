@@ -1,0 +1,123 @@
+{
+  "schema_version": "stage10_p4_taa_release_v2",
+  "description": "Stage-10 P4 TAA release arm p4s_fo_t10d_f0001 (v6_stepcons element-conservation criterion revision): law=first_order, t_half=240 h (10 d), f0=0.001 (synthetic scenario, not calibrated). Scientific configuration is unchanged from inputs/p4s_fo_t10d_f0001.json and v4/v5 templates; all v5_refbudget acceptance/convergence tolerances and work budgets are unchanged, and only the element-conservation constraint basis is revised from a cumulative declared-inventory global_drift hard rejection gate to a single-step/single-solve vessel-total conservation criterion with the cumulative global element balance demoted to audit-only (THRESHOLD_AUDIT_V6_STEPCONS_CN.md).",
+  "numerics": {
+    "profile": "v6_stepcons",
+    "note": "v6_stepcons numerical profile (THRESHOLD_AUDIT_V6_STEPCONS_CN.md; stage10_numerics_v6_stepcons_2026-12-23). Inherits every v5_refbudget acceptance/convergence tolerance and work-budget value unchanged; adds exactly step_conservation_rtol=1e-6 (dimensionless) and step_conservation_atol_mol=1e-16 (mol per element per vessel step). The single-step vessel-total equilibrium-solve residual is the hard conservation gate; cumulative declared-inventory global element drift is audit-only and never rejects a step. Scientific scenario/gates unchanged. At execution time the profile values are authoritative."
+  },
+  "series": [
+    "A",
+    "B"
+  ],
+  "particle": {
+    "sieve": "single_100um",
+    "n_shells": 4,
+    "mesh_power": 1.0,
+    "porosity": 0.2,
+    "density_kg_L": 1.05,
+    "representative_grain_id_template": "{series}_rep_{sieve}",
+    "sieve_note": "Historical single 100 um diameter weight-1 sieve scenario (stage06 baseline). Scenario assumption, not a measured particle radius."
+  },
+  "chemistry": {
+    "taa_scenario": "none",
+    "diffusivity_factor": 0.001,
+    "bulk_phases": false,
+    "temperature_C": 240.0,
+    "pressure_bar": 33.0,
+    "pH_charge_mode": true,
+    "note": "taa_scenario='none': no TAA sulfur or co-product is placed in the initial solution; the per-arm release block supplies CH3CSNH2 + 2H2O -> NH4+ + Ac- + H2S dynamically (stage-10 15-channel _inject_taa_release: S +1, N +1, Acetate +1, H +2, O -2, water -2*m_water per dn). Everything else identical to the m4 template (diffusivity 1e-13 m2/s from factor 0.001, bulk_phases false, 240 C, 33 bar, pH_charge_mode=true). The release law and its parameters are declared synthetic scenarios, not measured kinetics."
+  },
+  "moving_boundary": {
+    "enabled": true,
+    "porosity_min": 0.01,
+    "porosity_diffusivity_exponent": 0.0,
+    "closure_tol_per_particle": 1e-12,
+    "cap_noise_rtol": 1e-06,
+    "label": "m4 phimin=0.01 D=const (P4 TAA release base, stage-10 chemistry) (p4s_fo_t10d_f0001)",
+    "note": "Same pre-registered morph rule as m4; Stage10MovingBoundaryVessel morph closure gate covers the N/Acetate channels."
+  },
+  "schedule": {
+    "warmup_first_s": 3600.0,
+    "warmup_second_s": 82800.0,
+    "daily_step_s": 86400.0,
+    "end_day": 20,
+    "checkpoint_days": [
+      0,
+      4,
+      6,
+      9,
+      15,
+      20
+    ],
+    "landmark_days": [
+      4,
+      9,
+      15,
+      20
+    ],
+    "substep_on_rejection": true,
+    "max_substep_depth": 8
+  },
+  "solver": {
+    "type": "stage07_n2_tight_hybrid_box_warm_v6",
+    "tol": 1e-05,
+    "max_iter": 100,
+    "eps_rel": 1e-06,
+    "box_step": 1.0,
+    "warm_divisor": 2.0,
+    "warm_depth": 2
+  },
+  "outputs": {
+    "profile_days": [
+      0,
+      4,
+      9,
+      15,
+      20
+    ],
+    "result_subdir": "results/stage_b_hem_v2_2026-12-24/p4release/B0"
+  },
+  "release": {
+    "enabled": true,
+    "law": "first_order",
+    "f0": 0.001,
+    "t_half_h": 240.0,
+    "t_half_d": 10.0,
+    "release_residual_tol_mol_batch": 1e-09,
+    "label": "p4s_fo_t10d_f0001",
+    "note": "f(t)=f0+(1-f0)*(1-exp(-ln2 t/t_half)); f(0)=f0 injected at t=0 by Stage5Vessel.__init__; remaining dynamic release injected per step; synthetic scenario, not a measured hydrolysis rate",
+    "max_release_fraction_increment": 1.0
+  },
+  "rate_control": {
+    "enabled": true,
+    "schema_version": "stage10_hem_v2_rate_control_v3",
+    "k0_mol_m2_s": 1.6e-07,
+    "area_roughness": 1.0,
+    "pH_exponent": 0.0,
+    "pH_ref": 5.0,
+    "local_conversion": {
+      "enabled": false,
+      "x_star": 0.5,
+      "exponent": 1.0
+    },
+    "local_diffusion": {
+      "enabled": false,
+      "D_layer_m2_s": 1e-15,
+      "c_ref_mol_m3": 1.0
+    },
+    "label": "B0_baseline",
+    "note": "Stage B baseline B0: no additional factor active; synthetic, not calibrated"
+  },
+  "stage_b": {
+    "schema_version": "stage10_hem_v2_stage_b_config_v1",
+    "revision_id": "hem_v2_stage_b_onefactor_2026-12-24",
+    "preregistration_doc": "PREREGISTRATION_STAGE_B_ONEFACTOR_PHASE_SHELL_CN.md",
+    "background": "p4release",
+    "arm": "B0",
+    "reference_only": true,
+    "description": "Baseline B0: all additional factors disabled (pH exponent 0, local conversion/diffusion disabled, no phase selection); synthetic, not calibrated.",
+    "synthetic": true,
+    "calibrated": false,
+    "one_factor_design": true
+  }
+}

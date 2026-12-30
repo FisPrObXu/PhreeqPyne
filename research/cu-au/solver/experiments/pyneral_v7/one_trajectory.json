@@ -1,0 +1,38 @@
+{
+  "experiment_id": "Pyneral-v7-single-grain-r2",
+  "scientific_question": "For count exactly one, do finite-liquid local equilibrium and a dissolution ceiling yield different trajectories through day 9? How different are they from the previously observed representative-grain results per particle?",
+  "baseline_configuration": "cases/hematite/single_grain.json",
+  "baseline_sha256": "0b13f57d8e5b1dfbf4b624d52af2b315d79cb650883cf41490136a2983f0277f",
+  "changed_factor": "Use the baseline as M1. For M0 replace only rate_control with the object {\"enabled\":false}. UTF-8 LF, 2-space indent, final newline.",
+  "m0_sha256": "030967e35f34d364e0bb766a09460be3a999e4269570f82bed8c9500ebbb6a07",
+  "fixed_parameters": "One hematite sphere, initial radius 50 um, porosity 0.20, liquid 1.806708991128466 uL including pores, finite feed in mol, 240 C, 33 bar, one liquid, t_half 240 h, f0 0.001, same enabled phases and transport. B is a label.",
+  "physical_assumptions": "Synthetic, uncalibrated. Explicit initial electroneutrality adjustment, remaining_taa_v1 ledger. No pressure or temperature extrapolation, no additional source. Reference loadings are per 4538.639061555951 statistical grains. Extensive terms are divided by this count once. Absolute tolerances stay in mol per vessel, so their scale relative to the inventory changes.",
+  "numerical_configuration": {
+    "profile": "v6_stepcons",
+    "shells": 4,
+    "dt_max_s": 3600,
+    "max_iter": 100,
+    "vessel_step_rtol": 0.000001,
+    "vessel_step_atol_mol": 1e-16,
+    "particle_closure_mol": 1e-12,
+    "audit": "legacy",
+    "rollback": "rm_cells_v1",
+    "nonlinear": "legacy",
+    "interval_s": 86400,
+    "history_storage": "memory"
+  },
+  "engine_version": "serial PhreeqcRM 3.8.6, shared native ICDR, project acetate extension",
+  "runtime_manifest_sha256": "58345210fd4c6ed6cc7ea541b969429e15f2b50a152e467f0aa408395b4ddbf1",
+  "database_sha256": "91530960368980a452a7c890b24ed40822076fd445e62c286723615f73cf564f",
+  "observation_source": "Internal scale and mechanism test. No observations for scoring, d15 and d20 excluded. Representative runs are known. No causal attribution to count alone if source or time paths differ.",
+  "representative_grain_sha256": {
+    "M0": "a11e98b3a21c2a75d2bf0d14fb859b7b2c1b5bb37a7e2d80663cc062f6d98bd3",
+    "M1": "ee08ab705a62244e0355380112b3d78b54491808d7c3376f952dd3ac112cab3a"
+  },
+  "evaluation_metrics": [
+    "Count 1, independent initial atom and water checks, every-step actual shell sums for 8 phases, finite precursor ledger, original step and closure gates, water, cumulative drift and rejected-state rollback before interpretation. Validate last daily restart from the latest complete slot against the uninterrupted run.",
+    "At 0 h, 1 h and days 1 through 9 compare actual X_Hem, five wt%, Ccp minus Bn, R, porosity, Cu Fe S Au in solids and solution, S release, pH and pe. Report absolute deviations by column. Compare event brackets and first crossings without interpolation. Report any reversal of phase dominance separately.",
+    "Report dt distribution, work, all absent, incomplete or failed cases. No threshold for agreement between two physical scales."
+  ],
+  "termination_conditions": "216 h or an explicit solver, control or state failure, retaining accepted prefix and failure diagnostics. No tuning to the result."
+}

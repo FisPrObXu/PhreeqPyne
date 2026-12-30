@@ -1,0 +1,16 @@
+{
+  "method": "realized",
+  "attempted": 420,
+  "counts": {
+    "ok": 418,
+    "negative_input": 2
+  },
+  "n_above_one": 417,
+  "n_higher_next": 6,
+  "min_SI": 0.29546097921033265,
+  "median_SI": 2.2206915196343058,
+  "max_SI": 6.650270459205878,
+  "max_abs_difference": 0.0014184993877073282,
+  "median_abs_difference": 1.6139833487471833e-06,
+  "max_relative_error": 4.3340962652578557e-16
+}

@@ -1,0 +1,21 @@
+panel,plot,series,point,x_label,y_label,x,y
+a,1,Gradual,1,Rate scenario,Maximum error (pp),0.91,12.396673098095846
+a,1,Gradual,2,Rate scenario,Maximum error (pp),1.91,8.082975361381457
+a,1,Gradual,3,Rate scenario,Maximum error (pp),2.91,7.812641578871677
+a,1,Gradual,4,Rate scenario,Maximum error (pp),3.91,13.640519907851981
+a,1,Gradual,5,Rate scenario,Maximum error (pp),4.91,14.803988292893301
+a,2,Full,1,Rate scenario,Maximum error (pp),1.09,18.28222796979111
+a,2,Full,2,Rate scenario,Maximum error (pp),2.09,15.136165427657104
+a,2,Full,3,Rate scenario,Maximum error (pp),3.09,15.136165427657104
+a,2,Full,4,Rate scenario,Maximum error (pp),4.09,15.136165427657104
+a,2,Full,5,Rate scenario,Maximum error (pp),5.09,14.837783611558237
+a,3,5 pp,1,Rate scenario,Maximum error (pp),0.5,5.0
+a,3,5 pp,2,Rate scenario,Maximum error (pp),5.5,5.0
+b,1,A,1,Shells,Ccp in rim (%),0.92,74.93452075018008
+b,1,A,2,Shells,Ccp in rim (%),1.92,10.636832367232369
+b,1,A,3,Shells,Ccp in rim (%),2.92,4.547085421508605
+b,1,A,4,Shells,Ccp in rim (%),3.92,1.0135014812921679
+b,2,B,1,Shells,Ccp in rim (%),1.08,74.97171073282631
+b,2,B,2,Shells,Ccp in rim (%),2.08,10.757167764490283
+b,2,B,3,Shells,Ccp in rim (%),3.08,16.471966661362647
+b,2,B,4,Shells,Ccp in rim (%),4.08,3.756056655099766

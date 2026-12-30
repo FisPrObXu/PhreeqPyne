@@ -1,0 +1,40 @@
+{
+  "reference": "7.1.0.dev0",
+  "host": "Windows x64 Visual Studio 18 Insiders, v14.52",
+  "native_options": [
+    "CMAKE_CXX_FLAGS_RELEASE:STRING=/MD /O2 /Ob2 /DNDEBUG",
+    "PHREEQPYNE_BUILD_HOST:BOOL=OFF",
+    "PHREEQPYNE_BUILD_ICDR:BOOL=ON",
+    "PHREEQPYNE_BUILD_PHREESCALE_EXT:BOOL=OFF",
+    "PHREEQPYNE_BUILD_PROPERTIES:BOOL=OFF",
+    "CMAKE_GENERATOR:INTERNAL=Visual Studio 18 2026"
+  ],
+  "rm_build": "Ninja Release BUILD_SHARED_LIBS=ON PHREEQCRM_BUILD_MPI=OFF PHREEQCRM_DISABLE_OPENMP=OFF PHREEQCRM_BUILD_PYTHON=OFF PHREEQCRM_WITH_YAML_CPP=OFF PHREEQCRM_USE_ZLIB=OFF",
+  "rm_archive_sha256": "286470679d18deeae210ebf1a23336afd7cc941f45ad3b0b2fbcc8d93c32b233",
+  "bridge_abi": "MSVC /LD /EHsc /O2 /DNDEBUG /MD /openmp /std:c++17 /DUSE_OPENMP /DUSE_PHRQ_ALLOC",
+  "runtime_manifest_sha256": "58345210fd4c6ed6cc7ea541b969429e15f2b50a152e467f0aa408395b4ddbf1",
+  "runtime_sha256": {
+    "icdr.dll": "4bd2999f6aec1dbf23fe76f4342865451241f14426d84918381a32825941bf08",
+    "LICENSE": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+    "PhreeqcRM.dll": "b8e018d4ce32b62cee386b7db308b51ef3387b4eedbd961a45c6776b6eb8eb9a",
+    "PHREEQC_ThermoddemV1.10_15Dec2020.dat": "91530960368980a452a7c890b24ed40822076fd445e62c286723615f73cf564f",
+    "README.md": "0d3f100d91618e86cc8efe911f9c6d4e588ca7d2ef770471836e2b1114682328",
+    "rm_basis_order.dll": "a4fe1a05d720b678e668ac7c2edd90b109fd17f9de0525543b52652026c346f4",
+    "rm_cell_checkpoint.dll": "aa2cb694cd35f2d8c72275c7141d7486605f696aa91b0615e73183f5215aa3f0",
+    "selected_output_bridge.dll": "ec8c504e78ac65df6ef2423776f2f7bdcaa976e6b3d651ac3a215fd1941178ef"
+  },
+  "source_sha256": {
+    "icdr/CMakeLists.txt": "c9696679c1723429c189a42a92630eeef5a818dce18eed709745f1de8aca9823",
+    "icdr/include/icdr.h": "a18bbe75de56e5a2945c41585b61eaa67d2d0659f3722e0b839de5022ef9efa3",
+    "icdr/include/icdr_thermo.h": "5f7f56d0ca0fc49c00226d2b24720ee09b001dfbfa32f9a2c8780145f4f49182",
+    "icdr/src/geometry.cpp": "cbb329a045371a21c83e610ad12b139ddabd4f9943e990e85ffb1bfcb3e55758",
+    "icdr/src/icdr_internal.h": "b826cefc8d83a8b62b2082a4950385a138641cf3a96d42bdd1b9e5d0472ccce1",
+    "icdr/src/icdr_kernel.cpp": "80ee334a478c6b2da61af2a6334725b01a69dd7df16ecc000c1f3c2023f4d3f1",
+    "icdr/src/thermo.cpp": "d6da7be30983c0903cfe44c8679d847b9eb3ea5902c0e2cdf12efb4262f52e5d",
+    "icdr/tests/icdr_selftest.cpp": "6d6d907b3d95252f2a8e7012fa23a56d745f7c6f4bc1c23322dbed5fce25d6a3",
+    "performance/rm_basis_order.cpp": "160485a4536b9208140e7f851af7ab6453abf0b607e120db4896b4309cebd7ab",
+    "performance/rm_cell_checkpoint.cpp": "6d560bddad2377a53460c97bbf6fd158d9866e5b28cda4030f8ba059ec0af465",
+    "performance/rm_cell_workspace.hpp": "835f349ddfb8b001305563554f51f202fca62db0ca9ee6a03c5a71a81a44068f",
+    "performance/selected_output_bridge.cpp": "35f95034610e257509172c4c86b458b821877556971c741ff5f4412d6c6dbb43"
+  }
+}

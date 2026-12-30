@@ -1,0 +1,189 @@
+panel,plot,series,point,x_label,y_label,x,y
+a,1,Hem,1,Fluid and case,Mass fraction (%),0.78,72.8
+a,1,Hem,2,Fluid and case,Mass fraction (%),1.78,61.23017367589513
+a,1,Hem,3,Fluid and case,Mass fraction (%),2.78,49.10619435070909
+a,1,Hem,4,Fluid and case,Mass fraction (%),3.78,72.80369088273024
+a,1,Hem,5,Fluid and case,Mass fraction (%),4.78,84.5
+a,1,Hem,6,Fluid and case,Mass fraction (%),5.78,61.22543717564725
+a,1,Hem,7,Fluid and case,Mass fraction (%),6.78,66.09455604703429
+a,1,Hem,8,Fluid and case,Mass fraction (%),7.78,82.41525551345447
+a,2,Ccp,1,Fluid and case,Mass fraction (%),0.89,24.5
+a,2,Ccp,2,Fluid and case,Mass fraction (%),1.89,19.077257231667218
+a,2,Ccp,3,Fluid and case,Mass fraction (%),2.89,33.980994991444256
+a,2,Ccp,4,Fluid and case,Mass fraction (%),3.89,17.399575419953976
+a,2,Ccp,5,Fluid and case,Mass fraction (%),4.89,12.0
+a,2,Ccp,6,Fluid and case,Mass fraction (%),5.89,19.0859545083484
+a,2,Ccp,7,Fluid and case,Mass fraction (%),6.89,12.936577052954373
+a,2,Ccp,8,Fluid and case,Mass fraction (%),7.89,4.9748494942163175
+a,3,Bn,1,Fluid and case,Mass fraction (%),2.0,9.01423059194967
+a,3,Bn,2,Fluid and case,Mass fraction (%),3.0,0.0
+a,3,Bn,3,Fluid and case,Mass fraction (%),4.0,1.647667965759115
+a,3,Bn,4,Fluid and case,Mass fraction (%),5.0,3.5
+a,3,Bn,5,Fluid and case,Mass fraction (%),6.0,9.00800388757991
+a,3,Bn,6,Fluid and case,Mass fraction (%),7.0,12.724345571424868
+a,3,Bn,7,Fluid and case,Mass fraction (%),8.0,8.780454695184211
+a,4,Py,1,Fluid and case,Mass fraction (%),1.11,2.7
+a,4,Py,2,Fluid and case,Mass fraction (%),2.11,10.678338500487984
+a,4,Py,3,Fluid and case,Mass fraction (%),3.11,16.912810657846656
+a,4,Py,4,Fluid and case,Mass fraction (%),4.11,8.149065731556679
+a,4,Py,5,Fluid and case,Mass fraction (%),6.11,10.68060442842444
+a,4,Py,6,Fluid and case,Mass fraction (%),7.11,8.244521328586465
+a,4,Py,7,Fluid and case,Mass fraction (%),8.11,3.8294402971450086
+a,5,Mag,1,Fluid and case,Mass fraction (%),2.22,0.0
+a,5,Mag,2,Fluid and case,Mass fraction (%),3.22,0.0
+a,5,Mag,3,Fluid and case,Mass fraction (%),4.22,0.0
+a,5,Mag,4,Fluid and case,Mass fraction (%),6.22,0.0
+a,5,Mag,5,Fluid and case,Mass fraction (%),7.22,0.0
+a,5,Mag,6,Fluid and case,Mass fraction (%),8.22,0.0
+b,1,A Ctrl,1,Time (h),Hem consumed (%),4.0,0.735923223549928
+b,1,A Ctrl,2,Time (h),Hem consumed (%),24.0,5.550011441376523
+b,1,A Ctrl,3,Time (h),Hem consumed (%),48.0,11.118299921139341
+b,1,A Ctrl,4,Time (h),Hem consumed (%),72.0,16.463319770972507
+b,1,A Ctrl,5,Time (h),Hem consumed (%),96.0,21.58963923348354
+b,2,A PK,1,Time (h),Hem consumed (%),4.0,1.2670918174482515
+b,2,A PK,2,Time (h),Hem consumed (%),24.0,9.237299908385943
+b,2,A PK,3,Time (h),Hem consumed (%),48.0,18.305748586548297
+b,2,A PK,4,Time (h),Hem consumed (%),72.0,26.770125189468676
+b,2,A PK,5,Time (h),Hem consumed (%),96.0,34.65939669991934
+b,3,A Joint,1,Time (h),Hem consumed (%),4.0,0.5284350557353545
+b,3,A Joint,2,Time (h),Hem consumed (%),24.0,3.890029746275847
+b,3,A Joint,3,Time (h),Hem consumed (%),48.0,7.831386971856135
+b,3,A Joint,4,Time (h),Hem consumed (%),72.0,11.672629391202417
+b,3,A Joint,5,Time (h),Hem consumed (%),96.0,15.4119384527044
+b,4,B Ctrl,1,Time (h),Hem consumed (%),4.0,0.7359231128430621
+b,4,B Ctrl,2,Time (h),Hem consumed (%),24.0,5.550010732382383
+b,4,B Ctrl,3,Time (h),Hem consumed (%),48.0,11.118299082676986
+b,4,B Ctrl,4,Time (h),Hem consumed (%),72.0,16.46331888891801
+b,4,B Ctrl,5,Time (h),Hem consumed (%),96.0,21.58963833602283
+b,5,B PK,1,Time (h),Hem consumed (%),4.0,0.5633905692270513
+b,5,B PK,2,Time (h),Hem consumed (%),24.0,4.209687872973634
+b,5,B PK,3,Time (h),Hem consumed (%),48.0,8.467281838921403
+b,5,B PK,4,Time (h),Hem consumed (%),72.0,12.597101291383005
+b,5,B PK,5,Time (h),Hem consumed (%),96.0,16.60014582985596
+b,6,B Joint,1,Time (h),Hem consumed (%),4.0,0.22532558247425616
+b,6,B Joint,2,Time (h),Hem consumed (%),24.0,1.7030876123782401
+b,6,B Joint,3,Time (h),Hem consumed (%),48.0,3.457168296029245
+b,6,B Joint,4,Time (h),Hem consumed (%),72.0,5.190377063196882
+b,6,B Joint,5,Time (h),Hem consumed (%),96.0,6.902833559771116
+c,1,A Ctrl,1,Time (h),Sulfide Cu (µmol),4.0,0.8513964014957125
+c,1,A Ctrl,2,Time (h),Sulfide Cu (µmol),24.0,6.360667218020445
+c,1,A Ctrl,3,Time (h),Sulfide Cu (µmol),48.0,12.809139180543724
+c,1,A Ctrl,4,Time (h),Sulfide Cu (µmol),72.0,18.96416653797641
+c,1,A Ctrl,5,Time (h),Sulfide Cu (µmol),96.0,24.81268046540813
+c,2,A PK,1,Time (h),Sulfide Cu (µmol),4.0,0.8517433729817868
+c,2,A PK,2,Time (h),Sulfide Cu (µmol),24.0,6.3629778729559545
+c,2,A PK,3,Time (h),Sulfide Cu (µmol),48.0,12.778365873540523
+c,2,A PK,4,Time (h),Sulfide Cu (µmol),72.0,18.83457073453586
+c,2,A PK,5,Time (h),Sulfide Cu (µmol),96.0,24.63699413431699
+c,3,A Joint,1,Time (h),Sulfide Cu (µmol),4.0,0.433446963044786
+c,3,A Joint,2,Time (h),Sulfide Cu (µmol),24.0,3.2078353059443137
+c,3,A Joint,3,Time (h),Sulfide Cu (µmol),48.0,6.497086172279552
+c,3,A Joint,4,Time (h),Sulfide Cu (µmol),72.0,9.743208254595942
+c,3,A Joint,5,Time (h),Sulfide Cu (µmol),96.0,12.922715030506916
+c,4,B Ctrl,1,Time (h),Sulfide Cu (µmol),4.0,0.8513881101344494
+c,4,B Ctrl,2,Time (h),Sulfide Cu (µmol),24.0,6.360167797982584
+c,4,B Ctrl,3,Time (h),Sulfide Cu (µmol),48.0,12.807997346374925
+c,4,B Ctrl,4,Time (h),Sulfide Cu (µmol),72.0,18.96268866328913
+c,4,B Ctrl,5,Time (h),Sulfide Cu (µmol),96.0,24.81272428569936
+c,5,B PK,1,Time (h),Sulfide Cu (µmol),4.0,0.8512922932636862
+c,5,B PK,2,Time (h),Sulfide Cu (µmol),24.0,6.359642315105983
+c,5,B PK,3,Time (h),Sulfide Cu (µmol),48.0,12.811504823921512
+c,5,B PK,4,Time (h),Sulfide Cu (µmol),72.0,19.00267284428029
+c,5,B PK,5,Time (h),Sulfide Cu (µmol),96.0,24.891559085276125
+c,6,B Joint,1,Time (h),Sulfide Cu (µmol),4.0,0.43336744639584274
+c,6,B Joint,2,Time (h),Sulfide Cu (µmol),24.0,3.2073442695151293
+c,6,B Joint,3,Time (h),Sulfide Cu (µmol),48.0,6.496023679721032
+c,6,B Joint,4,Time (h),Sulfide Cu (µmol),72.0,9.741399731155537
+c,6,B Joint,5,Time (h),Sulfide Cu (µmol),96.0,12.944169997976424
+d,1,A Ctrl,1,Time (h),Sulfide Fe/Cu (mol/mol),4.0,1.0824960583720855
+d,1,A Ctrl,2,Time (h),Sulfide Fe/Cu (mol/mol),24.0,1.0925057995707907
+d,1,A Ctrl,3,Time (h),Sulfide Fe/Cu (mol/mol),48.0,1.086168998460406
+d,1,A Ctrl,4,Time (h),Sulfide Fe/Cu (mol/mol),72.0,1.0861848388825348
+d,1,A Ctrl,5,Time (h),Sulfide Fe/Cu (mol/mol),96.0,1.0885237964356707
+d,2,A PK,1,Time (h),Sulfide Fe/Cu (mol/mol),4.0,1.8591633390168505
+d,2,A PK,2,Time (h),Sulfide Fe/Cu (mol/mol),24.0,1.8176023975530524
+d,2,A PK,3,Time (h),Sulfide Fe/Cu (mol/mol),48.0,1.7932919882732692
+d,2,A PK,4,Time (h),Sulfide Fe/Cu (mol/mol),72.0,1.7793706504292366
+d,2,A PK,5,Time (h),Sulfide Fe/Cu (mol/mol),96.0,1.7613242977099026
+d,3,A Joint,1,Time (h),Sulfide Fe/Cu (mol/mol),4.0,1.5248488552886876
+d,3,A Joint,2,Time (h),Sulfide Fe/Cu (mol/mol),24.0,1.518449062045298
+d,3,A Joint,3,Time (h),Sulfide Fe/Cu (mol/mol),48.0,1.509224466046944
+d,3,A Joint,4,Time (h),Sulfide Fe/Cu (mol/mol),72.0,1.4992728806195843
+d,3,A Joint,5,Time (h),Sulfide Fe/Cu (mol/mol),96.0,1.4925900154028735
+d,4,B Ctrl,1,Time (h),Sulfide Fe/Cu (mol/mol),4.0,1.0824716947556614
+d,4,B Ctrl,2,Time (h),Sulfide Fe/Cu (mol/mol),24.0,1.0927722118435619
+d,4,B Ctrl,3,Time (h),Sulfide Fe/Cu (mol/mol),48.0,1.0867045763087901
+d,4,B Ctrl,4,Time (h),Sulfide Fe/Cu (mol/mol),72.0,1.0863437530687303
+d,4,B Ctrl,5,Time (h),Sulfide Fe/Cu (mol/mol),96.0,1.0888841323762621
+d,5,B PK,1,Time (h),Sulfide Fe/Cu (mol/mol),4.0,0.8288482357553286
+d,5,B PK,2,Time (h),Sulfide Fe/Cu (mol/mol),24.0,0.8289586081705458
+d,5,B PK,3,Time (h),Sulfide Fe/Cu (mol/mol),48.0,0.8276122063438439
+d,5,B PK,4,Time (h),Sulfide Fe/Cu (mol/mol),72.0,0.8294142442171725
+d,5,B PK,5,Time (h),Sulfide Fe/Cu (mol/mol),96.0,0.8342089266076276
+d,6,B Joint,1,Time (h),Sulfide Fe/Cu (mol/mol),4.0,0.6511447758895319
+d,6,B Joint,2,Time (h),Sulfide Fe/Cu (mol/mol),24.0,0.6650034382426507
+d,6,B Joint,3,Time (h),Sulfide Fe/Cu (mol/mol),48.0,0.6664883898823256
+d,6,B Joint,4,Time (h),Sulfide Fe/Cu (mol/mol),72.0,0.6672523117629133
+d,6,B Joint,5,Time (h),Sulfide Fe/Cu (mol/mol),96.0,0.6677853141608824
+d,7,A XRD,1,Time (h),Sulfide Fe/Cu (mol/mol),96.0,1.1685728675987685
+d,8,B XRD,1,Time (h),Sulfide Fe/Cu (mol/mol),96.0,0.7217444925991572
+e,1,A Ctrl,1,Time (h),Native Au (µmol),4.0,0.0038937457186519124
+e,1,A Ctrl,2,Time (h),Native Au (µmol),24.0,0.024017323767937415
+e,1,A Ctrl,3,Time (h),Native Au (µmol),48.0,0.047579815178837005
+e,1,A Ctrl,4,Time (h),Native Au (µmol),72.0,0.07021118694093818
+e,1,A Ctrl,5,Time (h),Native Au (µmol),96.0,0.0916823051307423
+e,2,A PK,1,Time (h),Native Au (µmol),4.0,0.004055056988928708
+e,2,A PK,2,Time (h),Native Au (µmol),24.0,0.02510391817468168
+e,2,A PK,3,Time (h),Native Au (µmol),48.0,0.04953909485525924
+e,2,A PK,4,Time (h),Native Au (µmol),72.0,0.07257857543333862
+e,2,A PK,5,Time (h),Native Au (µmol),96.0,0.09457602367028091
+e,3,A Joint,1,Time (h),Native Au (µmol),4.0,0.0020381559460503312
+e,3,A Joint,2,Time (h),Native Au (µmol),24.0,0.01245978323153156
+e,3,A Joint,3,Time (h),Native Au (µmol),48.0,0.024808435842916823
+e,3,A Joint,4,Time (h),Native Au (µmol),72.0,0.03698209208779511
+e,3,A Joint,5,Time (h),Native Au (µmol),96.0,0.04894372582350942
+e,4,B Ctrl,1,Time (h),Native Au (µmol),4.0,0.0028005435087518227
+e,4,B Ctrl,2,Time (h),Native Au (µmol),24.0,0.018546311112029628
+e,4,B Ctrl,3,Time (h),Native Au (µmol),48.0,0.03694846199338548
+e,4,B Ctrl,4,Time (h),Native Au (µmol),72.0,0.05471620678139379
+e,4,B Ctrl,5,Time (h),Native Au (µmol),96.0,0.07154841741091478
+e,5,B PK,1,Time (h),Native Au (µmol),4.0,0.0025502624093561143
+e,5,B PK,2,Time (h),Native Au (µmol),24.0,0.016629964712525362
+e,5,B PK,3,Time (h),Native Au (µmol),48.0,0.033103668830301115
+e,5,B PK,4,Time (h),Native Au (µmol),72.0,0.049086085319102725
+e,5,B PK,5,Time (h),Native Au (µmol),96.0,0.06434117674808813
+e,6,B Joint,1,Time (h),Native Au (µmol),4.0,0.001189672809691863
+e,6,B Joint,2,Time (h),Native Au (µmol),24.0,0.007632214263805452
+e,6,B Joint,3,Time (h),Native Au (µmol),48.0,0.015275144585082182
+e,6,B Joint,4,Time (h),Native Au (µmol),72.0,0.022822878360301602
+e,6,B Joint,5,Time (h),Native Au (µmol),96.0,0.030273606813145705
+f,1,A Ctrl,1,Time (h),Interior Au share (%),4.0,2.7788685239160933
+f,1,A Ctrl,2,Time (h),Interior Au share (%),24.0,2.3335231272435104
+f,1,A Ctrl,3,Time (h),Interior Au share (%),48.0,2.298245229758204
+f,1,A Ctrl,4,Time (h),Interior Au share (%),72.0,2.2413512737985535
+f,1,A Ctrl,5,Time (h),Interior Au share (%),96.0,2.2297287401620998
+f,2,A PK,1,Time (h),Interior Au share (%),4.0,1.933055947787399
+f,2,A PK,2,Time (h),Interior Au share (%),24.0,1.418707491369871
+f,2,A PK,3,Time (h),Interior Au share (%),48.0,1.416476417844028
+f,2,A PK,4,Time (h),Interior Au share (%),72.0,1.427749585626765
+f,2,A PK,5,Time (h),Interior Au share (%),96.0,1.4535398585888666
+f,3,A Joint,1,Time (h),Interior Au share (%),4.0,3.110885610764402
+f,3,A Joint,2,Time (h),Interior Au share (%),24.0,1.9480155207405618
+f,3,A Joint,3,Time (h),Interior Au share (%),48.0,1.8480773387209604
+f,3,A Joint,4,Time (h),Interior Au share (%),72.0,1.8283773651594248
+f,3,A Joint,5,Time (h),Interior Au share (%),96.0,1.800422321828479
+f,4,B Ctrl,1,Time (h),Interior Au share (%),4.0,9.683625255978868
+f,4,B Ctrl,2,Time (h),Interior Au share (%),24.0,9.195589821747523
+f,4,B Ctrl,3,Time (h),Interior Au share (%),48.0,9.2233198870455
+f,4,B Ctrl,4,Time (h),Interior Au share (%),72.0,9.142909808283619
+f,4,B Ctrl,5,Time (h),Interior Au share (%),96.0,9.15160177561314
+f,5,B PK,1,Time (h),Interior Au share (%),4.0,11.724953061640077
+f,5,B PK,2,Time (h),Interior Au share (%),24.0,11.60329821073437
+f,5,B PK,3,Time (h),Interior Au share (%),48.0,11.689029225251703
+f,5,B PK,4,Time (h),Interior Au share (%),72.0,11.659596923337668
+f,5,B PK,5,Time (h),Interior Au share (%),96.0,11.661355288895416
+f,6,B Joint,1,Time (h),Interior Au share (%),4.0,15.402779825136307
+f,6,B Joint,2,Time (h),Interior Au share (%),24.0,13.950609643675643
+f,6,B Joint,3,Time (h),Interior Au share (%),48.0,13.857808854339916
+f,6,B Joint,4,Time (h),Interior Au share (%),72.0,13.85725010641799
+f,6,B Joint,5,Time (h),Interior Au share (%),96.0,13.88346263246721

@@ -1,0 +1,65 @@
+panel,plot,series,point,x_label,y_label,x,y
+a,1,H\-(\p125(2))S,1,Interval (d),Relative to days 1-4,0.823,1.0
+a,1,H\-(\p125(2))S,2,Interval (d),Relative to days 1-4,1.823,0.995981228150621
+a,1,H\-(\p125(2))S,3,Interval (d),Relative to days 1-4,2.823,0.9897664462002049
+a,1,H\-(\p125(2))S,4,Interval (d),Relative to days 1-4,3.823,0.9865363690998431
+a,2,HS\+(\p125(-)),1,Interval (d),Relative to days 1-4,0.9410000000000001,1.0
+a,2,HS\+(\p125(-)),2,Interval (d),Relative to days 1-4,1.941,0.9963223495787904
+a,2,HS\+(\p125(-)),3,Interval (d),Relative to days 1-4,2.941,0.9907760360959676
+a,2,HS\+(\p125(-)),4,Interval (d),Relative to days 1-4,3.941,0.9879021892483691
+a,3,Hem area,1,Interval (d),Relative to days 1-4,1.059,1.0
+a,3,Hem area,2,Interval (d),Relative to days 1-4,2.059,0.9521285511490359
+a,3,Hem area,3,Interval (d),Relative to days 1-4,3.059,0.8880827025373493
+a,3,Hem area,4,Interval (d),Relative to days 1-4,4.059,0.8261850361541366
+a,4,Fe release,1,Interval (d),Relative to days 1-4,1.177,1.0
+a,4,Fe release,2,Interval (d),Relative to days 1-4,2.177,0.9518412478734499
+a,4,Fe release,3,Interval (d),Relative to days 1-4,3.177,0.8874707990841396
+a,4,Fe release,4,Interval (d),Relative to days 1-4,4.177,0.8254540717328275
+b,1,Reference,1,Time (d),Index relative to day 4,4.0,1.0
+b,1,Reference,2,Time (d),Index relative to day 4,9.0,0.9742067218244496
+b,1,Reference,3,Time (d),Index relative to day 4,15.0,0.9369670322882651
+b,1,Reference,4,Time (d),Index relative to day 4,20.0,0.9147240111784205
+b,2,Ccp share,1,Time (d),Index relative to day 4,4.0,1.0
+b,2,Ccp share,2,Time (d),Index relative to day 4,9.0,1.8492322665274121
+b,2,Ccp share,3,Time (d),Index relative to day 4,15.0,2.5215039088333873
+b,2,Ccp share,4,Time (d),Index relative to day 4,20.0,2.9371467120777357
+b,3,Random,1,Time (d),Index relative to day 4,4.0,1.0
+b,3,Random,2,Time (d),Index relative to day 4,9.0,0.6485155303923795
+b,3,Random,3,Time (d),Index relative to day 4,15.0,0.5901268366943642
+b,3,Random,4,Time (d),Index relative to day 4,20.0,0.5909737627368238
+c,1,Reading bounds 1,1,Interval (d),Fe growth factor,0.881,1.0236637250704534
+c,1,Reading bounds 1,2,Interval (d),Fe growth factor,1.009,1.0236637250704534
+c,1,Reading bounds 1,3,Interval (d),Fe growth factor,0.945,1.0236637250704534
+c,1,Reading bounds 1,4,Interval (d),Fe growth factor,0.945,1.5597971547743976
+c,1,Reading bounds 1,5,Interval (d),Fe growth factor,0.881,1.5597971547743976
+c,1,Reading bounds 1,6,Interval (d),Fe growth factor,1.009,1.5597971547743976
+c,2,Reading bounds 2,1,Interval (d),Fe growth factor,1.881,1.0
+c,2,Reading bounds 2,2,Interval (d),Fe growth factor,2.009,1.0
+c,2,Reading bounds 2,3,Interval (d),Fe growth factor,1.945,1.0
+c,2,Reading bounds 2,4,Interval (d),Fe growth factor,1.945,1.6676506901525172
+c,2,Reading bounds 2,5,Interval (d),Fe growth factor,1.881,1.6676506901525172
+c,2,Reading bounds 2,6,Interval (d),Fe growth factor,2.009,1.6676506901525172
+c,3,Reading bounds 3,1,Interval (d),Fe growth factor,2.881,1.1589979022992745
+c,3,Reading bounds 3,2,Interval (d),Fe growth factor,3.009,1.1589979022992745
+c,3,Reading bounds 3,3,Interval (d),Fe growth factor,2.945,1.1589979022992745
+c,3,Reading bounds 3,4,Interval (d),Fe growth factor,2.945,1.8654871796873065
+c,3,Reading bounds 3,5,Interval (d),Fe growth factor,2.881,1.8654871796873065
+c,3,Reading bounds 3,6,Interval (d),Fe growth factor,3.009,1.8654871796873065
+c,4,Minimum,1,Interval (d),Fe growth factor,0.945,1.2751354905938685
+c,4,Minimum,2,Interval (d),Fe growth factor,1.945,1.1866379474076478
+c,4,Minimum,3,Interval (d),Fe growth factor,2.945,1.4670615942311895
+c,5,Reference,1,Interval (d),Fe growth factor,1.055,2.1909711470315254
+c,5,Reference,2,Interval (d),Fe growth factor,2.055,1.6095412574224672
+c,5,Reference,3,Interval (d),Fe growth factor,3.055,1.293500392885635
+d,1,Bath to rim,1,Interval (d),Net Au (nmol/d),0.87,7.547195929180966
+d,1,Bath to rim,2,Interval (d),Net Au (nmol/d),1.87,7.081556319354208
+d,1,Bath to rim,3,Interval (d),Net Au (nmol/d),2.87,6.431400533639169
+d,1,Bath to rim,4,Interval (d),Net Au (nmol/d),3.87,5.903716447855206
+d,2,Rim to interior,1,Interval (d),Net Au (nmol/d),1.0,1.046123597052721
+d,2,Rim to interior,2,Interval (d),Net Au (nmol/d),2.0,0.9751366056117213
+d,2,Rim to interior,3,Interval (d),Net Au (nmol/d),3.0,0.8733541400830575
+d,2,Rim to interior,4,Interval (d),Net Au (nmol/d),4.0,0.8001503363427733
+d,3,Rim gain,1,Interval (d),Net Au (nmol/d),1.13,6.5010360263498495
+d,3,Rim gain,2,Interval (d),Net Au (nmol/d),2.13,6.106467431628962
+d,3,Rim gain,3,Interval (d),Net Au (nmol/d),3.13,5.558118975409213
+d,3,Rim gain,4,Interval (d),Net Au (nmol/d),4.13,5.103619935127984

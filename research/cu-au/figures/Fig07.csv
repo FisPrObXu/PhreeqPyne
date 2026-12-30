@@ -1,0 +1,233 @@
+panel,plot,series,point,x_label,y_label,x,y
+a,1,Hem,1,Fluid and case,Mass fraction (%),0.78,72.8
+a,1,Hem,2,Fluid and case,Mass fraction (%),1.78,61.23017367589513
+a,1,Hem,3,Fluid and case,Mass fraction (%),2.78,49.10619435070909
+a,1,Hem,4,Fluid and case,Mass fraction (%),3.78,72.80369088273024
+a,1,Hem,5,Fluid and case,Mass fraction (%),4.78,84.5
+a,1,Hem,6,Fluid and case,Mass fraction (%),5.78,61.22543717564725
+a,1,Hem,7,Fluid and case,Mass fraction (%),6.78,66.09455604703429
+a,1,Hem,8,Fluid and case,Mass fraction (%),7.78,82.41525551345447
+a,2,Ccp,1,Fluid and case,Mass fraction (%),0.89,24.5
+a,2,Ccp,2,Fluid and case,Mass fraction (%),1.89,19.077257231667218
+a,2,Ccp,3,Fluid and case,Mass fraction (%),2.89,33.980994991444256
+a,2,Ccp,4,Fluid and case,Mass fraction (%),3.89,17.399575419953976
+a,2,Ccp,5,Fluid and case,Mass fraction (%),4.89,12.0
+a,2,Ccp,6,Fluid and case,Mass fraction (%),5.89,19.0859545083484
+a,2,Ccp,7,Fluid and case,Mass fraction (%),6.89,12.936577052954373
+a,2,Ccp,8,Fluid and case,Mass fraction (%),7.89,4.9748494942163175
+a,3,Bn,1,Fluid and case,Mass fraction (%),2.0,9.01423059194967
+a,3,Bn,2,Fluid and case,Mass fraction (%),3.0,0.0
+a,3,Bn,3,Fluid and case,Mass fraction (%),4.0,1.647667965759115
+a,3,Bn,4,Fluid and case,Mass fraction (%),5.0,3.5
+a,3,Bn,5,Fluid and case,Mass fraction (%),6.0,9.00800388757991
+a,3,Bn,6,Fluid and case,Mass fraction (%),7.0,12.724345571424868
+a,3,Bn,7,Fluid and case,Mass fraction (%),8.0,8.780454695184211
+a,4,Py,1,Fluid and case,Mass fraction (%),1.11,2.7
+a,4,Py,2,Fluid and case,Mass fraction (%),2.11,10.678338500487984
+a,4,Py,3,Fluid and case,Mass fraction (%),3.11,16.912810657846656
+a,4,Py,4,Fluid and case,Mass fraction (%),4.11,8.149065731556679
+a,4,Py,5,Fluid and case,Mass fraction (%),6.11,10.68060442842444
+a,4,Py,6,Fluid and case,Mass fraction (%),7.11,8.244521328586465
+a,4,Py,7,Fluid and case,Mass fraction (%),8.11,3.8294402971450086
+a,5,Mag,1,Fluid and case,Mass fraction (%),2.22,0.0
+a,5,Mag,2,Fluid and case,Mass fraction (%),3.22,0.0
+a,5,Mag,3,Fluid and case,Mass fraction (%),4.22,0.0
+a,5,Mag,4,Fluid and case,Mass fraction (%),6.22,0.0
+a,5,Mag,5,Fluid and case,Mass fraction (%),7.22,0.0
+a,5,Mag,6,Fluid and case,Mass fraction (%),8.22,0.0
+b,1,Hem,1,Fluid and case,Mass fraction (%),0.7,40.8
+b,1,Hem,2,Fluid and case,Mass fraction (%),1.7,50.14779520601896
+b,1,Hem,3,Fluid and case,Mass fraction (%),2.7,58.6
+b,1,Hem,4,Fluid and case,Mass fraction (%),3.7,66.2575578590012
+b,2,Ccp,1,Fluid and case,Mass fraction (%),0.85,50.5
+b,2,Ccp,2,Fluid and case,Mass fraction (%),1.85,31.508252662502002
+b,2,Ccp,3,Fluid and case,Mass fraction (%),2.85,16.9
+b,2,Ccp,4,Fluid and case,Mass fraction (%),3.85,9.771555121883994
+b,3,Bn,1,Fluid and case,Mass fraction (%),1.0,1.9
+b,3,Bn,2,Fluid and case,Mass fraction (%),2.0,3.3624270047712614
+b,3,Bn,3,Fluid and case,Mass fraction (%),3.0,19.0
+b,3,Bn,4,Fluid and case,Mass fraction (%),4.0,16.542607343717727
+b,4,Py,1,Fluid and case,Mass fraction (%),1.15,6.8
+b,4,Py,2,Fluid and case,Mass fraction (%),2.15,14.981525126707778
+b,4,Py,3,Fluid and case,Mass fraction (%),3.15,5.6
+b,4,Py,4,Fluid and case,Mass fraction (%),4.15,7.428279675397087
+b,5,Mag,1,Fluid and case,Mass fraction (%),2.3,0.0
+b,5,Mag,2,Fluid and case,Mass fraction (%),4.3,0.0
+c,1,Hem,1,Time (h),Mass fraction (%),4.0,98.93088642350459
+c,1,Hem,2,Time (h),Mass fraction (%),24.0,92.37519572019234
+c,1,Hem,3,Time (h),Mass fraction (%),48.0,85.20601763845843
+c,1,Hem,4,Time (h),Mass fraction (%),72.0,78.70803909505658
+c,1,Hem,5,Time (h),Mass fraction (%),96.0,72.80369088273024
+c,1,Hem,6,Time (h),Mass fraction (%),120.0,67.44039464419077
+c,1,Hem,7,Time (h),Mass fraction (%),144.0,62.54564787728765
+c,1,Hem,8,Time (h),Mass fraction (%),168.0,58.06491195836624
+c,1,Hem,9,Time (h),Mass fraction (%),192.0,53.94469056103983
+c,1,Hem,10,Time (h),Mass fraction (%),216.0,50.14779520601896
+c,2,XRD Hem,1,Time (h),Mass fraction (%),96.0,72.8
+c,2,XRD Hem,2,Time (h),Mass fraction (%),216.0,40.8
+c,3,Ccp,1,Time (h),Mass fraction (%),4.0,0.6982654814506153
+c,3,Ccp,2,Time (h),Mass fraction (%),24.0,4.96350992770996
+c,3,Ccp,3,Time (h),Mass fraction (%),48.0,9.573070555310712
+c,3,Ccp,4,Time (h),Mass fraction (%),72.0,13.68294631970039
+c,3,Ccp,5,Time (h),Mass fraction (%),96.0,17.399575419953976
+c,3,Ccp,6,Time (h),Mass fraction (%),120.0,20.7722611515948
+c,3,Ccp,7,Time (h),Mass fraction (%),144.0,23.84309981058969
+c,3,Ccp,8,Time (h),Mass fraction (%),168.0,26.628887273561606
+c,3,Ccp,9,Time (h),Mass fraction (%),192.0,29.180345241237934
+c,3,Ccp,10,Time (h),Mass fraction (%),216.0,31.508252662502002
+c,4,XRD Ccp,1,Time (h),Mass fraction (%),96.0,24.5
+c,4,XRD Ccp,2,Time (h),Mass fraction (%),216.0,50.5
+c,5,Bn,1,Time (h),Mass fraction (%),4.0,0.05080301686482713
+c,5,Bn,2,Time (h),Mass fraction (%),24.0,0.38003336632997914
+c,5,Bn,3,Time (h),Mass fraction (%),48.0,0.7929711944341717
+c,5,Bn,4,Time (h),Mass fraction (%),72.0,1.2310050262810384
+c,5,Bn,5,Time (h),Mass fraction (%),96.0,1.647667965759115
+c,5,Bn,6,Time (h),Mass fraction (%),120.0,2.024895880125897
+c,5,Bn,7,Time (h),Mass fraction (%),144.0,2.374312833554371
+c,5,Bn,8,Time (h),Mass fraction (%),168.0,2.7148864904555516
+c,5,Bn,9,Time (h),Mass fraction (%),192.0,3.039835352315956
+c,5,Bn,10,Time (h),Mass fraction (%),216.0,3.3624270047712614
+c,6,XRD Bn,1,Time (h),Mass fraction (%),216.0,1.9
+c,7,Py,1,Time (h),Mass fraction (%),4.0,0.32004507817997196
+c,7,Py,2,Time (h),Mass fraction (%),24.0,2.2812609857677226
+c,7,Py,3,Time (h),Mass fraction (%),48.0,4.427940611796678
+c,7,Py,4,Time (h),Mass fraction (%),72.0,6.378009558961994
+c,7,Py,5,Time (h),Mass fraction (%),96.0,8.149065731556679
+c,7,Py,6,Time (h),Mass fraction (%),120.0,9.762448324088538
+c,7,Py,7,Time (h),Mass fraction (%),144.0,11.23693947856829
+c,7,Py,8,Time (h),Mass fraction (%),168.0,12.591314277616595
+c,7,Py,9,Time (h),Mass fraction (%),192.0,13.835128845406283
+c,7,Py,10,Time (h),Mass fraction (%),216.0,14.981525126707778
+c,8,XRD Py,1,Time (h),Mass fraction (%),96.0,2.7
+c,8,XRD Py,2,Time (h),Mass fraction (%),216.0,6.8
+d,1,Hem,1,Time (h),Mass fraction (%),4.0,99.34674496385742
+d,1,Hem,2,Time (h),Mass fraction (%),24.0,95.24142889791385
+d,1,Hem,3,Time (h),Mass fraction (%),48.0,90.64918736137007
+d,1,Hem,4,Time (h),Mass fraction (%),72.0,86.38491010191208
+d,1,Hem,5,Time (h),Mass fraction (%),96.0,82.41525551345447
+d,1,Hem,6,Time (h),Mass fraction (%),120.0,78.72356975870345
+d,1,Hem,7,Time (h),Mass fraction (%),144.0,75.28650206753488
+d,1,Hem,8,Time (h),Mass fraction (%),168.0,72.07883707638928
+d,1,Hem,9,Time (h),Mass fraction (%),192.0,69.07558477538434
+d,1,Hem,10,Time (h),Mass fraction (%),216.0,66.2575578590012
+d,2,XRD Hem,1,Time (h),Mass fraction (%),96.0,84.5
+d,2,XRD Hem,2,Time (h),Mass fraction (%),216.0,58.6
+d,3,Ccp,1,Time (h),Mass fraction (%),4.0,0.19186323968494987
+d,3,Ccp,2,Time (h),Mass fraction (%),24.0,1.349191310536476
+d,3,Ccp,3,Time (h),Mass fraction (%),48.0,2.645660198523918
+d,3,Ccp,4,Time (h),Mass fraction (%),72.0,3.8515859108642534
+d,3,Ccp,5,Time (h),Mass fraction (%),96.0,4.9748494942163175
+d,3,Ccp,6,Time (h),Mass fraction (%),120.0,6.016595881405274
+d,3,Ccp,7,Time (h),Mass fraction (%),144.0,7.01958388764719
+d,3,Ccp,8,Time (h),Mass fraction (%),168.0,7.977450824613625
+d,3,Ccp,9,Time (h),Mass fraction (%),192.0,8.89548213137259
+d,3,Ccp,10,Time (h),Mass fraction (%),216.0,9.771555121883994
+d,4,XRD Ccp,1,Time (h),Mass fraction (%),96.0,12.0
+d,4,XRD Ccp,2,Time (h),Mass fraction (%),216.0,16.9
+d,5,Bn,1,Time (h),Mass fraction (%),4.0,0.32816925724967005
+d,5,Bn,2,Time (h),Mass fraction (%),24.0,2.3812280100075442
+d,5,Bn,3,Time (h),Mass fraction (%),48.0,4.675031366753393
+d,5,Bn,4,Time (h),Mass fraction (%),72.0,6.8020685362813404
+d,5,Bn,5,Time (h),Mass fraction (%),96.0,8.780454695184211
+d,5,Bn,6,Time (h),Mass fraction (%),120.0,10.617617352895834
+d,5,Bn,7,Time (h),Mass fraction (%),144.0,12.290704743277976
+d,5,Bn,8,Time (h),Mass fraction (%),168.0,13.825196828853127
+d,5,Bn,9,Time (h),Mass fraction (%),192.0,15.236805446976305
+d,5,Bn,10,Time (h),Mass fraction (%),216.0,16.542607343717727
+d,6,XRD Bn,1,Time (h),Mass fraction (%),96.0,3.5
+d,6,XRD Bn,2,Time (h),Mass fraction (%),216.0,19.0
+d,7,Py,1,Time (h),Mass fraction (%),4.0,0.13322253920795782
+d,7,Py,2,Time (h),Mass fraction (%),24.0,1.02815178154214
+d,7,Py,3,Time (h),Mass fraction (%),48.0,2.0301210733526194
+d,7,Py,4,Time (h),Mass fraction (%),72.0,2.9614354509423313
+d,7,Py,5,Time (h),Mass fraction (%),96.0,3.8294402971450086
+d,7,Py,6,Time (h),Mass fraction (%),120.0,4.642217006995445
+d,7,Py,7,Time (h),Mass fraction (%),144.0,5.403209301539943
+d,7,Py,8,Time (h),Mass fraction (%),168.0,6.118515270143957
+d,7,Py,9,Time (h),Mass fraction (%),192.0,6.792127646266759
+d,7,Py,10,Time (h),Mass fraction (%),216.0,7.428279675397087
+d,8,XRD Py,1,Time (h),Mass fraction (%),216.0,5.6
+e,1,A Ctrl,1,Time (h),Native Au (µmol),4.0,0.0038937457186519124
+e,1,A Ctrl,2,Time (h),Native Au (µmol),24.0,0.024017323767937415
+e,1,A Ctrl,3,Time (h),Native Au (µmol),48.0,0.047579815178837005
+e,1,A Ctrl,4,Time (h),Native Au (µmol),72.0,0.07021118694093818
+e,1,A Ctrl,5,Time (h),Native Au (µmol),96.0,0.0916823051307423
+e,2,A PK,1,Time (h),Native Au (µmol),4.0,0.004055056988928708
+e,2,A PK,2,Time (h),Native Au (µmol),24.0,0.02510391817468168
+e,2,A PK,3,Time (h),Native Au (µmol),48.0,0.04953909485525924
+e,2,A PK,4,Time (h),Native Au (µmol),72.0,0.07257857543333862
+e,2,A PK,5,Time (h),Native Au (µmol),96.0,0.09457602367028091
+e,3,A Joint,1,Time (h),Native Au (µmol),4.0,0.0020381559460503312
+e,3,A Joint,2,Time (h),Native Au (µmol),24.0,0.01245978323153156
+e,3,A Joint,3,Time (h),Native Au (µmol),48.0,0.024808435842916823
+e,3,A Joint,4,Time (h),Native Au (µmol),72.0,0.03698209208779511
+e,3,A Joint,5,Time (h),Native Au (µmol),96.0,0.04894372582350942
+e,3,A Joint,6,Time (h),Native Au (µmol),120.0,0.06057456448958473
+e,3,A Joint,7,Time (h),Native Au (µmol),144.0,0.07185293449732955
+e,3,A Joint,8,Time (h),Native Au (µmol),168.0,0.08284246635950435
+e,3,A Joint,9,Time (h),Native Au (µmol),192.0,0.09355988133420509
+e,3,A Joint,10,Time (h),Native Au (µmol),216.0,0.10404335774790702
+e,4,B Ctrl,1,Time (h),Native Au (µmol),4.0,0.0028005435087518227
+e,4,B Ctrl,2,Time (h),Native Au (µmol),24.0,0.018546311112029628
+e,4,B Ctrl,3,Time (h),Native Au (µmol),48.0,0.03694846199338548
+e,4,B Ctrl,4,Time (h),Native Au (µmol),72.0,0.05471620678139379
+e,4,B Ctrl,5,Time (h),Native Au (µmol),96.0,0.07154841741091478
+e,5,B PK,1,Time (h),Native Au (µmol),4.0,0.0025502624093561143
+e,5,B PK,2,Time (h),Native Au (µmol),24.0,0.016629964712525362
+e,5,B PK,3,Time (h),Native Au (µmol),48.0,0.033103668830301115
+e,5,B PK,4,Time (h),Native Au (µmol),72.0,0.049086085319102725
+e,5,B PK,5,Time (h),Native Au (µmol),96.0,0.06434117674808813
+e,6,B Joint,1,Time (h),Native Au (µmol),4.0,0.001189672809691863
+e,6,B Joint,2,Time (h),Native Au (µmol),24.0,0.007632214263805452
+e,6,B Joint,3,Time (h),Native Au (µmol),48.0,0.015275144585082182
+e,6,B Joint,4,Time (h),Native Au (µmol),72.0,0.022822878360301602
+e,6,B Joint,5,Time (h),Native Au (µmol),96.0,0.030273606813145705
+e,6,B Joint,6,Time (h),Native Au (µmol),120.0,0.037652195641455055
+e,6,B Joint,7,Time (h),Native Au (µmol),144.0,0.044861529795710155
+e,6,B Joint,8,Time (h),Native Au (µmol),168.0,0.05195255420156623
+e,6,B Joint,9,Time (h),Native Au (µmol),192.0,0.05887133798984665
+e,6,B Joint,10,Time (h),Native Au (µmol),216.0,0.0656816304566402
+f,1,A Ctrl,1,Time (h),Interior Au share (%),4.0,2.7788685239160933
+f,1,A Ctrl,2,Time (h),Interior Au share (%),24.0,2.3335231272435104
+f,1,A Ctrl,3,Time (h),Interior Au share (%),48.0,2.298245229758204
+f,1,A Ctrl,4,Time (h),Interior Au share (%),72.0,2.2413512737985535
+f,1,A Ctrl,5,Time (h),Interior Au share (%),96.0,2.2297287401620998
+f,2,A PK,1,Time (h),Interior Au share (%),4.0,1.933055947787399
+f,2,A PK,2,Time (h),Interior Au share (%),24.0,1.418707491369871
+f,2,A PK,3,Time (h),Interior Au share (%),48.0,1.416476417844028
+f,2,A PK,4,Time (h),Interior Au share (%),72.0,1.427749585626765
+f,2,A PK,5,Time (h),Interior Au share (%),96.0,1.4535398585888666
+f,3,A Joint,1,Time (h),Interior Au share (%),4.0,3.110885610764402
+f,3,A Joint,2,Time (h),Interior Au share (%),24.0,1.9480155207405618
+f,3,A Joint,3,Time (h),Interior Au share (%),48.0,1.8480773387209604
+f,3,A Joint,4,Time (h),Interior Au share (%),72.0,1.8283773651594248
+f,3,A Joint,5,Time (h),Interior Au share (%),96.0,1.800422321828479
+f,3,A Joint,6,Time (h),Interior Au share (%),120.0,1.7752985440247828
+f,3,A Joint,7,Time (h),Interior Au share (%),144.0,1.7726540348967266
+f,3,A Joint,8,Time (h),Interior Au share (%),168.0,1.7724590937308646
+f,3,A Joint,9,Time (h),Interior Au share (%),192.0,1.7758281780243275
+f,3,A Joint,10,Time (h),Interior Au share (%),216.0,1.777138864049418
+f,4,B Ctrl,1,Time (h),Interior Au share (%),4.0,9.683625255978868
+f,4,B Ctrl,2,Time (h),Interior Au share (%),24.0,9.195589821747523
+f,4,B Ctrl,3,Time (h),Interior Au share (%),48.0,9.2233198870455
+f,4,B Ctrl,4,Time (h),Interior Au share (%),72.0,9.142909808283619
+f,4,B Ctrl,5,Time (h),Interior Au share (%),96.0,9.15160177561314
+f,5,B PK,1,Time (h),Interior Au share (%),4.0,11.724953061640077
+f,5,B PK,2,Time (h),Interior Au share (%),24.0,11.60329821073437
+f,5,B PK,3,Time (h),Interior Au share (%),48.0,11.689029225251703
+f,5,B PK,4,Time (h),Interior Au share (%),72.0,11.659596923337668
+f,5,B PK,5,Time (h),Interior Au share (%),96.0,11.661355288895416
+f,6,B Joint,1,Time (h),Interior Au share (%),4.0,15.402779825136307
+f,6,B Joint,2,Time (h),Interior Au share (%),24.0,13.950609643675643
+f,6,B Joint,3,Time (h),Interior Au share (%),48.0,13.857808854339916
+f,6,B Joint,4,Time (h),Interior Au share (%),72.0,13.85725010641799
+f,6,B Joint,5,Time (h),Interior Au share (%),96.0,13.88346263246721
+f,6,B Joint,6,Time (h),Interior Au share (%),120.0,13.866341402491019
+f,6,B Joint,7,Time (h),Interior Au share (%),144.0,13.862246955723135
+f,6,B Joint,8,Time (h),Interior Au share (%),168.0,13.836885155118619
+f,6,B Joint,9,Time (h),Interior Au share (%),192.0,13.834910266319895
+f,6,B Joint,10,Time (h),Interior Au share (%),216.0,13.822299038002937
+f,7,A floor,1,Time (h),Interior Au share (%),74.25967957925683,0.0
+f,7,A floor,2,Time (h),Interior Au share (%),74.25967957925683,18.0
+f,8,B floor,1,Time (h),Interior Au share (%),100.5458792891116,0.0
+f,8,B floor,2,Time (h),Interior Au share (%),100.5458792891116,18.0

@@ -1,0 +1,19 @@
+{
+  "experiment_id": "P4-rejection-memory-r1",
+  "baseline": "design.json",
+  "baseline_sha256": "df09f08429e3a8ad85c381a03127b11af82f6eb0b45241e885ec3c67f2f96ba0",
+  "question": "Can a longer memory of a rejected step reduce high-cost nonlinear failures without changing phase dominance at common times?",
+  "motivation": "M1m8t3600B repeatedly increased dt immediately after a successful retry. Larger trials incurred 100-iteration failures. Development case only.",
+  "control": {"solver_dt_reject_ceiling_factor": 0.75, "solver_dt_reject_cooldown_steps": 2},
+  "candidate": {"solver_dt_reject_ceiling_factor": 0.5, "solver_dt_reject_cooldown_steps": 8},
+  "interpretation": "One alternative step-size controller. For eight accepted steps after a rejection, cap growth at the last halved step size, never shrinking a successful attempt. The comparison does not separate the effects of the two controller settings.",
+  "held_fixed": "M1, A0, v6_stepcons with max_iter=100, same controls, threads, runtime, chemistry, release, audit and RM rollback as the design. Reuse verified control trajectories. No new disabling of phases, iteration or audit.",
+  "cases": [
+    {"series":"B", "shells":8, "cap_s":3600, "control":"gridB/M1m8t3600B"},
+    {"series":"A", "shells":8, "cap_s":3600, "control":"mesh_verified/M1m8t3600A"},
+    {"series":"B", "shells":4, "cap_s":1800, "control":"grid/M1m4t1800B"}
+  ],
+  "hours": 2,
+  "interval_s": 3600,
+  "evaluation": "At 1 and 2 h report signed changes for X_Hem, five phase mass fractions, Cu hosts, radius, pore fraction and normalized bins. Report phase events, step sequence, maximum closure, step ratio, drift, command counts, rejection cost and total time. Compare source identities and test controller replay independently. Timings are observational on a shared machine. Even a faster run does not establish equivalence. No production promotion."
+}

@@ -1,0 +1,104 @@
+panel,plot,series,point,x_label,y_label,x,y
+a,1,A entry,1,Shells and boundary,Au concentration drop (µmol/L),0.775,114.88912452167678
+a,1,A entry,2,Shells and boundary,Au concentration drop (µmol/L),1.775,110.65873949412368
+a,1,A entry,3,Shells and boundary,Au concentration drop (µmol/L),2.775,116.69892731486688
+a,1,A entry,4,Shells and boundary,Au concentration drop (µmol/L),3.775,114.997705338271
+a,2,A inner,1,Shells and boundary,Au concentration drop (µmol/L),0.925,7.616261116726947
+a,2,A inner,2,Shells and boundary,Au concentration drop (µmol/L),1.925,1.9636780308725859
+a,2,A inner,3,Shells and boundary,Au concentration drop (µmol/L),2.925,1.2122898918929996
+a,2,A inner,4,Shells and boundary,Au concentration drop (µmol/L),3.925,0.51470704576834
+a,3,B entry,1,Shells and boundary,Au concentration drop (µmol/L),1.075,71.02226997011081
+a,3,B entry,2,Shells and boundary,Au concentration drop (µmol/L),2.075,55.324645489633994
+a,3,B entry,3,Shells and boundary,Au concentration drop (µmol/L),3.075,80.82217589205067
+a,3,B entry,4,Shells and boundary,Au concentration drop (µmol/L),4.075,74.76136454597477
+a,4,B inner,1,Shells and boundary,Au concentration drop (µmol/L),1.225,37.456001920843796
+a,4,B inner,2,Shells and boundary,Au concentration drop (µmol/L),2.225,15.44720331544313
+a,4,B inner,3,Shells and boundary,Au concentration drop (µmol/L),3.225,8.303434944121946
+a,4,B inner,4,Shells and boundary,Au concentration drop (µmol/L),4.225,4.068224297099489
+b,1,B8,1,Observation width (µm),Au with both phases (%),6.25,15.971485469932567
+b,1,B8,2,Observation width (µm),Au with both phases (%),12.5,100.0
+b,2,B8M,1,Observation width (µm),Au with both phases (%),6.25,85.84002860654215
+b,2,B8M,2,Observation width (µm),Au with both phases (%),12.5,100.0
+b,3,B16M,1,Observation width (µm),Au with both phases (%),3.125,8.836847522582637
+b,3,B16M,2,Observation width (µm),Au with both phases (%),6.25,89.7847974544211
+b,3,B16M,3,Observation width (µm),Au with both phases (%),12.5,100.0
+c,1,All steps,1,Bath competition,Positive rim Au gain (nmol),0.9299999999999999,19.503108079049547
+c,1,All steps,2,Bath competition,Positive rim Au gain (nmol),1.93,19.5059142770655
+c,1,All steps,3,Bath competition,Positive rim Au gain (nmol),2.93,19.707557738635874
+c,2,Bn loss with Ccp gain,1,Bath competition,Positive rim Au gain (nmol),1.07,0.0
+c,2,Bn loss with Ccp gain,2,Bath competition,Positive rim Au gain (nmol),2.07,0.0
+c,2,Bn loss with Ccp gain,3,Bath competition,Positive rim Au gain (nmol),3.07,14.740043689587509
+d,1,Net gain,1,Interval (d),Rim Au (nmol),0.9299999999999999,30.53233715814481
+d,1,Net gain,2,Interval (d),Rim Au (nmol),1.93,33.34871385245529
+d,1,Net gain,3,Interval (d),Rim Au (nmol),2.93,25.518099675639917
+d,2,Minimum from bath,1,Interval (d),Rim Au (nmol),1.07,26.324596198934994
+d,2,Minimum from bath,2,Interval (d),Rim Au (nmol),2.07,24.26713915877391
+d,2,Minimum from bath,3,Interval (d),Rim Au (nmol),3.07,11.19693723349784
+e,1,A grain,1,Day ending interval,Net Au (nmol/d),1.0,12.459783231531562
+e,1,A grain,2,Day ending interval,Net Au (nmol/d),2.0,12.34865261138526
+e,1,A grain,3,Day ending interval,Net Au (nmol/d),3.0,12.173656244878288
+e,1,A grain,4,Day ending interval,Net Au (nmol/d),4.0,11.961633735714308
+e,1,A grain,5,Day ending interval,Net Au (nmol/d),5.0,11.630838666075313
+e,1,A grain,6,Day ending interval,Net Au (nmol/d),6.0,11.278370007744812
+e,1,A grain,7,Day ending interval,Net Au (nmol/d),7.0,10.9895318621748
+e,1,A grain,8,Day ending interval,Net Au (nmol/d),8.0,10.717414974700759
+e,1,A grain,9,Day ending interval,Net Au (nmol/d),9.0,10.483476413701936
+e,1,A grain,10,Day ending interval,Net Au (nmol/d),10.0,10.249397887128481
+e,2,A rim,1,Day ending interval,Net Au (nmol/d),1.0,12.217064720330697
+e,2,A rim,2,Day ending interval,Net Au (nmol/d),2.0,12.132892041682052
+e,2,A rim,3,Day ending interval,Net Au (nmol/d),3.0,11.955963124886704
+e,2,A rim,4,Day ending interval,Net Au (nmol/d),4.0,11.75661217174897
+e,2,A rim,5,Day ending interval,Net Au (nmol/d),5.0,11.436653069503357
+e,2,A rim,6,Day ending interval,Net Au (nmol/d),6.0,11.08004542661915
+e,2,A rim,7,Day ending interval,Net Au (nmol/d),7.0,10.794886976273446
+e,2,A rim,8,Day ending interval,Net Au (nmol/d),8.0,10.524301067101788
+e,2,A rim,9,Day ending interval,Net Au (nmol/d),9.0,10.29594420376084
+e,2,A rim,10,Day ending interval,Net Au (nmol/d),10.0,10.06162424152707
+e,3,B grain,1,Day ending interval,Net Au (nmol/d),1.0,7.632214263805452
+e,3,B grain,2,Day ending interval,Net Au (nmol/d),2.0,7.642930321276727
+e,3,B grain,3,Day ending interval,Net Au (nmol/d),3.0,7.547733775219426
+e,3,B grain,4,Day ending interval,Net Au (nmol/d),4.0,7.450728452844096
+e,3,B grain,5,Day ending interval,Net Au (nmol/d),5.0,7.378588828309358
+e,3,B grain,6,Day ending interval,Net Au (nmol/d),6.0,7.209334154255096
+e,3,B grain,7,Day ending interval,Net Au (nmol/d),7.0,7.091024405856068
+e,3,B grain,8,Day ending interval,Net Au (nmol/d),8.0,6.918783788280415
+e,3,B grain,9,Day ending interval,Net Au (nmol/d),9.0,6.81029246679357
+e,3,B grain,10,Day ending interval,Net Au (nmol/d),10.0,6.694911049440847
+e,3,B grain,11,Day ending interval,Net Au (nmol/d),11.0,6.5818095475581515
+e,3,B grain,12,Day ending interval,Net Au (nmol/d),12.0,6.476384316273723
+e,3,B grain,13,Day ending interval,Net Au (nmol/d),13.0,6.378950022035198
+e,3,B grain,14,Day ending interval,Net Au (nmol/d),14.0,6.274115130415026
+e,3,B grain,15,Day ending interval,Net Au (nmol/d),15.0,6.182699139083368
+e,3,B grain,16,Day ending interval,Net Au (nmol/d),16.0,6.087424374046563
+e,3,B grain,17,Day ending interval,Net Au (nmol/d),17.0,5.986608289577276
+e,3,B grain,18,Day ending interval,Net Au (nmol/d),18.0,5.8963489067823645
+e,3,B grain,19,Day ending interval,Net Au (nmol/d),19.0,5.812147905174257
+e,3,B grain,20,Day ending interval,Net Au (nmol/d),20.0,5.736339186012714
+e,4,B rim,1,Day ending interval,Net Au (nmol/d),1.0,6.567473844693021
+e,4,B rim,2,Day ending interval,Net Au (nmol/d),2.0,6.590870401564416
+e,4,B rim,3,Day ending interval,Net Au (nmol/d),3.0,6.501910778173626
+e,4,B rim,4,Day ending interval,Net Au (nmol/d),4.0,6.410326899311507
+e,4,B rim,5,Day ending interval,Net Au (nmol/d),5.0,6.360631724534489
+e,4,B rim,6,Day ending interval,Net Au (nmol/d),6.0,6.211500099036442
+e,4,B rim,7,Day ending interval,Net Au (nmol/d),7.0,6.1212251942312506
+e,4,B rim,8,Day ending interval,Net Au (nmol/d),8.0,5.96260226482471
+e,4,B rim,9,Day ending interval,Net Au (nmol/d),9.0,5.8763778755179175
+e,4,B rim,10,Day ending interval,Net Au (nmol/d),10.0,5.780237296873956
+e,4,B rim,11,Day ending interval,Net Au (nmol/d),11.0,5.684661796519897
+e,4,B rim,12,Day ending interval,Net Au (nmol/d),12.0,5.596168195708273
+e,4,B rim,13,Day ending interval,Net Au (nmol/d),13.0,5.5153751084776275
+e,4,B rim,14,Day ending interval,Net Au (nmol/d),14.0,5.424323477891974
+e,4,B rim,15,Day ending interval,Net Au (nmol/d),15.0,5.347947976983562
+e,4,B rim,16,Day ending interval,Net Au (nmol/d),16.0,5.265323010420204
+e,4,B rim,17,Day ending interval,Net Au (nmol/d),17.0,5.174648190568718
+e,4,B rim,18,Day ending interval,Net Au (nmol/d),18.0,5.0955916739873715
+e,4,B rim,19,Day ending interval,Net Au (nmol/d),19.0,5.023026099933688
+e,4,B rim,20,Day ending interval,Net Au (nmol/d),20.0,4.959510700729936
+f,1,A rim,1,Time (d),Au per sulfide mass (nmol/mg),1.0,22.022860743764937
+f,1,A rim,2,Time (d),Au per sulfide mass (nmol/mg),4.0,21.732465920019774
+f,1,A rim,3,Time (d),Au per sulfide mass (nmol/mg),9.0,21.806650183038695
+f,2,B rim,1,Time (d),Au per sulfide mass (nmol/mg),1.0,17.11303862752291
+f,2,B rim,2,Time (d),Au per sulfide mass (nmol/mg),4.0,16.795365663334568
+f,2,B rim,3,Time (d),Au per sulfide mass (nmol/mg),9.0,16.80907070434781
+f,2,B rim,4,Time (d),Au per sulfide mass (nmol/mg),15.0,16.849560009103975
+f,2,B rim,5,Time (d),Au per sulfide mass (nmol/mg),20.0,16.8765367588036

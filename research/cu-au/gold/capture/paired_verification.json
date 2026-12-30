@@ -1,0 +1,82 @@
+{
+  "A": {
+    "on": {
+      "checksums": {
+        "particle_trajectory.csv": "2993c1b46ae88558de767c1d06205de7c5c666294331be259cb274e89147e8d4",
+        "bulk_trajectory.csv": "cd600458ca2e8fc36d3f6f671cf76f65e3748e9ae0ba33e301d6e5838f857f0f",
+        "fluid_state.csv": "4f32e756035436077ca600575c774cb5e9310afe0c2be6af4d1d73a064213d0f",
+        "face_fluxes.csv": "66e4c56f93af0bceb2dcab15fd91f9f797af189189930a73d5be0cc631cca2e2",
+        "morph_ledger.csv": "cb1d4df408f823ae4138d0d4e0838360deae351e422fe557b23e580b7e75e050",
+        "step_conservation_regions_v6.csv": "3b3b2a129293317564057f0746564ed1ae20f823efac29378e43c83ca1271507",
+        "step_conservation_v6.csv": "cec24963f125d66f0175662d0244a3f55669b2617789c77b7e8c34089b8f296c",
+        "checkpoints/ckpt_day000.json": "6e05d7a40fb5bb7ac2996a4b95ace08a20feb4bf09cff02c5f6f853fbbb4a68b",
+        "checkpoints/final_checkpoint.json": "2e2e94882d652ee84c3929923c687d8f9425b8f319016f3f6bfa1fde31434171",
+        "trial.json": "879a8c7170c85ad082f7922b123a0d06fcf2ba661c6cccb43401342d969b504d",
+        "states_hash.json": "35fc46c243f363d2fb9068995b232d416793b19c823e3b07184902683d4b852a"
+      },
+      "controls": true,
+      "accepted": 3,
+      "rejected": 0,
+      "observer_sha256": "10d554fbece9d929821d24da87589a327a364d234fbda39cdb123c2f5ea9ee13"
+    },
+    "off": {
+      "checksums": {
+        "particle_trajectory.csv": "2993c1b46ae88558de767c1d06205de7c5c666294331be259cb274e89147e8d4",
+        "bulk_trajectory.csv": "cd600458ca2e8fc36d3f6f671cf76f65e3748e9ae0ba33e301d6e5838f857f0f",
+        "fluid_state.csv": "4f32e756035436077ca600575c774cb5e9310afe0c2be6af4d1d73a064213d0f",
+        "face_fluxes.csv": "66e4c56f93af0bceb2dcab15fd91f9f797af189189930a73d5be0cc631cca2e2",
+        "morph_ledger.csv": "cb1d4df408f823ae4138d0d4e0838360deae351e422fe557b23e580b7e75e050",
+        "step_conservation_regions_v6.csv": "3b3b2a129293317564057f0746564ed1ae20f823efac29378e43c83ca1271507",
+        "step_conservation_v6.csv": "cec24963f125d66f0175662d0244a3f55669b2617789c77b7e8c34089b8f296c",
+        "checkpoints/ckpt_day000.json": "6e05d7a40fb5bb7ac2996a4b95ace08a20feb4bf09cff02c5f6f853fbbb4a68b",
+        "checkpoints/final_checkpoint.json": "2e2e94882d652ee84c3929923c687d8f9425b8f319016f3f6bfa1fde31434171",
+        "trial.json": "879a8c7170c85ad082f7922b123a0d06fcf2ba661c6cccb43401342d969b504d",
+        "states_hash.json": "35fc46c243f363d2fb9068995b232d416793b19c823e3b07184902683d4b852a"
+      },
+      "controls": true,
+      "accepted": 3,
+      "rejected": 0,
+      "observer_sha256": "10d554fbece9d929821d24da87589a327a364d234fbda39cdb123c2f5ea9ee13"
+    }
+  },
+  "B": {
+    "on": {
+      "checksums": {
+        "particle_trajectory.csv": "ab253395b6e61dc48305bfa354ca26c4e4a2a2e95a169b9e17274887256e8dc3",
+        "bulk_trajectory.csv": "30095fb415b3e2fc0a54a0f055340192a7b66241d944decbb2771879590bf6d7",
+        "fluid_state.csv": "fb6c6590d5e7f57b57063978e7c1c304b94221107f24ead7263ec0c11f7b0ad6",
+        "face_fluxes.csv": "d1fd3127ed3d905e3e45d6a44fb93ecc1574065f6faa54975a7494e558a258a5",
+        "morph_ledger.csv": "f87078b166b09832cc62a7e129c60d1501eea76853f8557cf98de19a7b8165af",
+        "step_conservation_regions_v6.csv": "4ea1db19ce558d2492e155ddfabb8a09b95199db01057bdd8f87558a2a42a971",
+        "step_conservation_v6.csv": "6b0af1c0d8445be267e3911e15b1caa76f8193a31073a22f50533227763c0dfd",
+        "checkpoints/ckpt_day000.json": "9aa210b2edfcf8663387a3d6237d1e0ac2450db84db20192a29fd22a3f711c5d",
+        "checkpoints/final_checkpoint.json": "a7d50044dad56992af01dd6eb254e265ee5a9d96375ec4bfe681ff15f47a2340",
+        "trial.json": "bd97f4feb7b2a57563674b9b422893503f63191e04a6a9319028dcc846be68b5",
+        "states_hash.json": "ff29789d34fc19d9f417c4ca8b3e0c03d3e9aa9f586e5eb1b9563378ce7e47a6"
+      },
+      "controls": true,
+      "accepted": 3,
+      "rejected": 0,
+      "observer_sha256": "10d554fbece9d929821d24da87589a327a364d234fbda39cdb123c2f5ea9ee13"
+    },
+    "off": {
+      "checksums": {
+        "particle_trajectory.csv": "ab253395b6e61dc48305bfa354ca26c4e4a2a2e95a169b9e17274887256e8dc3",
+        "bulk_trajectory.csv": "30095fb415b3e2fc0a54a0f055340192a7b66241d944decbb2771879590bf6d7",
+        "fluid_state.csv": "fb6c6590d5e7f57b57063978e7c1c304b94221107f24ead7263ec0c11f7b0ad6",
+        "face_fluxes.csv": "d1fd3127ed3d905e3e45d6a44fb93ecc1574065f6faa54975a7494e558a258a5",
+        "morph_ledger.csv": "f87078b166b09832cc62a7e129c60d1501eea76853f8557cf98de19a7b8165af",
+        "step_conservation_regions_v6.csv": "4ea1db19ce558d2492e155ddfabb8a09b95199db01057bdd8f87558a2a42a971",
+        "step_conservation_v6.csv": "6b0af1c0d8445be267e3911e15b1caa76f8193a31073a22f50533227763c0dfd",
+        "checkpoints/ckpt_day000.json": "9aa210b2edfcf8663387a3d6237d1e0ac2450db84db20192a29fd22a3f711c5d",
+        "checkpoints/final_checkpoint.json": "a7d50044dad56992af01dd6eb254e265ee5a9d96375ec4bfe681ff15f47a2340",
+        "trial.json": "bd97f4feb7b2a57563674b9b422893503f63191e04a6a9319028dcc846be68b5",
+        "states_hash.json": "ff29789d34fc19d9f417c4ca8b3e0c03d3e9aa9f586e5eb1b9563378ce7e47a6"
+      },
+      "controls": true,
+      "accepted": 3,
+      "rejected": 0,
+      "observer_sha256": "10d554fbece9d929821d24da87589a327a364d234fbda39cdb123c2f5ea9ee13"
+    }
+  }
+}

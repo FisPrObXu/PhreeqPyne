@@ -1,0 +1,37 @@
+{
+  "experiment_id": "Pyneral-v7-single-grain-discretization-r1",
+  "scientific_question": "Can numerical time selection explain changes in the explicit single-grain results? Does the C1 controller reduce repeated high-cost rejected trials without changing the conclusion about phase ordering?",
+  "baseline_configuration": "one_trajectory.json",
+  "baseline_sha256": "b4375b61dee2cb72fb35adf7cc03b336a7a76e14a6e8f2580569d7ccaa2c513d",
+  "known": "Registered during the two baseline executions. At 3.7 h M1 had 13 nonconvergences. M0 at day 1 differed in Hem from the previously observed representative result by about 0.07 pp.",
+  "numerical_configuration": {
+    "oneHalfB": {
+      "base": "M0",
+      "overrides": {
+        "solver_dt_max_s": 1800
+      }
+    },
+    "oneQuarterB": {
+      "base": "M0",
+      "overrides": {
+        "solver_dt_max_s": 900
+      }
+    },
+    "oneC1B": {
+      "base": "M1",
+      "overrides": {
+        "solver_dt_reject_ceiling_factor": 0.5,
+        "solver_dt_reject_cooldown_steps": 8
+      }
+    }
+  },
+  "changed_factor": "Time cap only in uncapped local chemistry. In M1 only change controller memory using the already defined C1 parameter pair. C1 remains experimental.",
+  "controller_sha256": "02069f130486378d9ddf20f2f31ed3a14a9a010fe29ac5821e799b7ac9711178",
+  "fixed_parameters": "Each baseline unchanged except its registered control. Same source, RM and native runtime, database, chemistry, loading and feed. Keep all 100 iterations, every legacy transport check, 1e-6 and 1e-16 mol vessel gates, 1e-12 mol particle closure.",
+  "evaluation_metrics": [
+    "Check exact inputs, controller, source and database. Report trajectory, number and cost of rejected steps, CPU, chemistry calls, actual time steps, cumulative relative drift, closure, verified rollbacks, memory and I/O.",
+    "At 1 h and each common integer day through day 9 compare X_Hem, five phase mass fractions, sign and magnitude of Ccp minus Bn, geometry, Cu, Fe, S, Au, common radial bins and phase-event brackets.",
+    "Compare M0 temporal differences per physical measure against the representative-grain scale difference. No convergence declaration based on endpoints alone. Report failure or missing data separately."
+  ],
+  "termination_conditions": "Stop each at 216 h or explicit solver failure. Do not change production controller or scientific assumptions based on these tests."
+}

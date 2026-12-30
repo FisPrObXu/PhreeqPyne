@@ -1,0 +1,34 @@
+{
+  "conditions": {
+    "source": "M16–20,29–31 and Table 1",
+    "T_C": 240,
+    "T_half_range_C": 1,
+    "P_autogenous_approx_bar": 33,
+    "vessel_mL": 12,
+    "reported_bulk_mL": 8,
+    "gold_stock_mL": 0.2,
+    "gold_stock_as_Au_mg_mL": 1,
+    "gold_salt": "KAuCl4",
+    "nominal_Au_mg": 0.2,
+    "reported_approx_Au_ppm": 25,
+    "Hem_mg": 10,
+    "Hem_purity_gt_pct": 99.5,
+    "sieve_um": [
+      100,
+      175
+    ],
+    "glovebox_N2_pct": 99,
+    "quench_min": 15,
+    "rinses": 3,
+    "Fe_source": "Hematite",
+    "S_source": "CH3CSNH2",
+    "H2S_release_above_C": 100,
+    "RT_pH_labels": {
+      "A": 3.3,
+      "B": 6.1
+    },
+    "calculated_hot_pH_reported_error": 0.01,
+    "hot_pH_includes_Hem_mg": 10,
+    "post_quench_pH": null
+  }
+}

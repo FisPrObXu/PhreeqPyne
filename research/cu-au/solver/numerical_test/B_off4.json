@@ -1,0 +1,136 @@
+{
+  "schema_version": "stage10_p4_taa_release_v2",
+  "numerics": {
+    "profile": "v6_stepcons",
+    "overrides": {
+      "solver_dt_max_s": 3600
+    }
+  },
+  "series": [
+    "A",
+    "B"
+  ],
+  "particle": {
+    "sieve": "single_100um",
+    "n_shells": 4,
+    "mesh_power": 1.0,
+    "porosity": 0.2,
+    "density_kg_L": 1.05,
+    "representative_grain_id_template": "{series}_rep_{sieve}",
+    "sieve_note": "Historical single 100 um diameter weight-1 sieve scenario (stage06 baseline). Scenario assumption, not a measured particle radius."
+  },
+  "chemistry": {
+    "taa_scenario": "none",
+    "diffusivity_factor": 0.001,
+    "bulk_phases": false,
+    "temperature_C": 240.0,
+    "pressure_bar": 33.0,
+    "pH_charge_mode": true,
+    "note": "taa_scenario='none': no TAA sulfur or co-product is placed in the initial solution; the per-arm release block supplies CH3CSNH2 + 2H2O -> NH4+ + Ac- + H2S dynamically (stage-10 15-channel _inject_taa_release: S +1, N +1, Acetate +1, H +2, O -2, water -2*m_water per dn). Everything else identical to the m4 template (diffusivity 1e-13 m2/s from factor 0.001, bulk_phases false, 240 C, 33 bar, pH_charge_mode=true). The release law and its parameters are declared synthetic scenarios, not measured kinetics."
+  },
+  "moving_boundary": {
+    "enabled": true,
+    "porosity_min": 0.01,
+    "porosity_diffusivity_exponent": 0.0,
+    "closure_tol_per_particle": 1e-12,
+    "cap_noise_rtol": 1e-06
+  },
+  "schedule": {
+    "warmup_first_s": 3600.0,
+    "warmup_second_s": 82800.0,
+    "daily_step_s": 86400.0,
+    "end_day": 20,
+    "checkpoint_days": [
+      0,
+      4,
+      6,
+      9,
+      15,
+      20
+    ],
+    "landmark_days": [
+      4,
+      9,
+      15,
+      20
+    ],
+    "substep_on_rejection": true,
+    "max_substep_depth": 8
+  },
+  "solver": {
+    "type": "stage07_n2_tight_hybrid_box_warm_v6",
+    "tol": 1e-05,
+    "max_iter": 100,
+    "eps_rel": 1e-06,
+    "box_step": 1.0,
+    "warm_divisor": 2.0,
+    "warm_depth": 2
+  },
+  "outputs": {
+    "profile_days": [
+      0,
+      4,
+      9,
+      15,
+      20
+    ]
+  },
+  "release": {
+    "enabled": true,
+    "law": "first_order",
+    "f0": 0.001,
+    "t_half_h": 240.0,
+    "t_half_d": 10.0,
+    "release_residual_tol_mol_batch": 1e-09,
+    "label": "p4s_fo_t10d_f0001",
+    "note": "f(t)=f0+(1-f0)*(1-exp(-ln2 t/t_half)); f(0)=f0 injected at t=0 by Stage5Vessel.__init__; remaining dynamic release injected per step; synthetic scenario, not a measured hydrolysis rate",
+    "max_release_fraction_increment": 1.0
+  },
+  "rate_control": {
+    "enabled": true,
+    "schema_version": "stage10_hem_v2_rate_control_v3",
+    "k0_mol_m2_s": 1.6e-07,
+    "area_roughness": 1.875,
+    "pH_exponent": 0.0,
+    "pH_ref": 5.0,
+    "local_conversion": {
+      "enabled": false,
+      "x_star": 0.5,
+      "exponent": 1.0
+    },
+    "local_diffusion": {
+      "enabled": false,
+      "D_layer_m2_s": 1e-15,
+      "c_ref_mol_m3": 1.0
+    },
+    "label": "R3G2_r3",
+    "note": "Fixed initial total effective area (1.875 x initial exterior sphere area) allocated by initial Hematite moles; A1 inventory law preserved. Geometric budget only, not an empirical roughness; synthetic, not calibrated.",
+    "area_model": "A1",
+    "initial_area_allocation": "grain_by_moles"
+  },
+  "description": "Independent 4 hour from-zero A/B system, shell Chc/Mag exclusion and optional solution-only Chc finite rate.",
+  "experiment": {
+    "baseline": "R3PK2_mag0_m4t3600",
+    "synthetic": true,
+    "calibrated": false,
+    "new_chc_bulk_mode": "off"
+  },
+  "execution": {
+    "rollback": "rm_cells_v1",
+    "nonlinear": "repeat_v2"
+  },
+  "phase_kinetics": {
+    "enabled": false
+  },
+  "phase_selection": {
+    "enabled": true,
+    "suppressed_phases": [
+      "Magnetite",
+      "Chalcocite(alpha)"
+    ],
+    "shell_scope": "all",
+    "n_shells": 4,
+    "label": "permanent_zero_stock_mag_chc",
+    "note": "From-zero all-shell exact phase exclusion; preserves zero Mag cap intent and user Chc observation; no inherited precipitate."
+  }
+}

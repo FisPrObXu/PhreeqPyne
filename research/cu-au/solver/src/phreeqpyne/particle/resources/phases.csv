@@ -1,0 +1,9 @@
+﻿series,day,Hem_wt_pct,Ccp_wt_pct,Bn_wt_pct,Py_wt_pct,Mag_wt_pct,sum_pct,reading_pp,soft_band_pp,zero_means
+A,4,72.8,24.5,0.0,2.7,0.0,100.0,3,10,unresolved_in_plot
+B,4,84.5,12.0,3.5,0.0,0.0,100.0,3,10,unresolved_in_plot
+A,9,40.8,50.5,1.9,6.8,0.0,100.0,3,10,unresolved_in_plot
+B,9,58.6,16.9,19.0,5.6,0.0,100.1,3,10,unresolved_in_plot
+A,15,29.7,65.8,3.1,1.4,0.0,100.0,3,10,unresolved_in_plot
+B,15,10.5,44.5,39.6,0.0,5.4,100.0,3,10,unresolved_in_plot
+A,20,21.6,71.3,3.5,3.5,0.0,99.9,3,10,unresolved_in_plot
+B,20,12.0,54.4,29.9,0.0,3.7,100.0,3,10,unresolved_in_plot

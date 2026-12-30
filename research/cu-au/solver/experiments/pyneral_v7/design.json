@@ -1,0 +1,127 @@
+{
+  "experiment_id": "Pyneral-v7-Hem-mechanisms-r1",
+  "status": "prospective v7 comparison; previously inspected legacy outcomes are retrospective",
+  "baseline_configuration": "../../cases/hematite/validated/B0_p4release.json",
+  "baseline_sha256": "6aa4f9155a36b16e5734218f4ac6e022e8cca03098fe5bbad3ae95cca84ce90a",
+  "engine_version": "serial PhreeqcRM 3.8.6; shared native ICDR; project acetate extension",
+  "runtime_manifest_sha256": "58345210fd4c6ed6cc7ea541b969429e15f2b50a152e467f0aa408395b4ddbf1",
+  "database_sha256": "91530960368980a452a7c890b24ed40822076fd445e62c286723615f73cf564f",
+  "observation_source": "particle/resources/phases.csv",
+  "observation_sha256": "4f601ce5204cc644d88eb6b1e1311abfa3dc473061385d7ca86f34cff510dc1d",
+  "fixed_parameters": "Unless listed in changed_factor, use the pinned B0 recipe, finite reservoir, all eight enabled solids, single grain class replicated by initial loading, 240 degC, 33 bar, 50 um initial radius, 0.20 initial porosity, 0.01 minimum, D factor 0.001. Synthetic sensitivity parameters are not measured.",
+  "physical_assumptions": "Local equilibrium after radial diffusion, cap where enabled, no bulk precipitation, synthetic first-order sulfur release and nominal ambient molar volumes. A3 treats active Hem volume share as a proxy for exposure. No host attribution of Au.",
+  "numerical_configuration": {
+    "solver": "v6_stepcons",
+    "rollback": "rm_cells_v1",
+    "nonlinear": "legacy",
+    "audit": "legacy",
+    "step_rtol": 0.000001,
+    "step_atol_mol": 1e-16,
+    "particle_closure_mol": 1e-12,
+    "mesh": [
+      4,
+      8,
+      16,
+      32
+    ],
+    "dt_max_s": [
+      3600,
+      1800,
+      900
+    ],
+    "primary_bins_R": [
+      0,
+      0.25,
+      0.5,
+      0.75,
+      1
+    ],
+    "job_threads": 1
+  },
+  "experiments": {
+    "M0": {
+      "baseline": "M1",
+      "scientific_question": "Is local equilibrium alone sufficient for a replacement trajectory?",
+      "changed_factor": "disable Hem dissolution cap"
+    },
+    "M1": {
+      "baseline": "B0",
+      "scientific_question": "How does limiting Hem dissolution affect Fe supply and Ccp versus Bn?",
+      "changed_factor": "reference with A0 and k0=1.6e-7 mol m^-2 s^-1"
+    },
+    "M2": {
+      "baseline": "M1",
+      "scientific_question": "Does water capacity bias the specific area?",
+      "changed_factor": "A1 inventory ratio"
+    },
+    "M3": {
+      "baseline": "M1",
+      "scientific_question": "How sensitive are the products to sulfur supply?",
+      "changed_factor": "synthetic first-order half-time 360 h instead of 240 h"
+    },
+    "M4": {
+      "baseline": "M1",
+      "scientific_question": "Does a product-layer kinetic resistance change competition?",
+      "changed_factor": "enable existing local diffusion factor D_layer=1e-15 m^2/s at 1 mol/m^3; pore diffusivity unchanged"
+    },
+    "M5": {
+      "baseline": "M1",
+      "scientific_question": "Does local acidity feed back on Hem dissolution?",
+      "changed_factor": "enable synthetic pH exponent 0.5 relative to pH 5"
+    },
+    "A2": {
+      "baseline": "M1",
+      "scientific_question": "What is the effect of prescribing the current outer interface?",
+      "changed_factor": "A2 fixed face during each step"
+    },
+    "A3": {
+      "baseline": "M2",
+      "scientific_question": "How sensitive is the trajectory to product coverage?",
+      "changed_factor": "A3 shell solid volume fraction exposure"
+    }
+  },
+  "termination_conditions": "Initial engineering window 2 h. Primary observations 96 and 216 h; longer reference trajectories only after screening. Record actual final accepted time, censored crossings and failed steps. Do not tune with non-blind days 15 or 20.",
+  "evaluation_metrics": {
+    "X_Hem": [
+      0.01,
+      0.05,
+      0.1,
+      0.2,
+      0.3,
+      0.5,
+      0.7,
+      0.9,
+      0.99
+    ],
+    "single_reading_pp": 3,
+    "difference_pp": 6,
+    "small_model_change_pp": 0.1,
+    "definition": "0.1 pp is a descriptive flag at the tabulated reporting precision. Never treat it as a fit or acceptance threshold.",
+    "time_trends": [
+      "A Hem d9<d4",
+      "A Ccp d9>d4",
+      "B Hem d9<d4",
+      "B Ccp d9>d4",
+      "B Bn d9>d4"
+    ],
+    "group_trends": [
+      "d4 Hem A<B",
+      "d4 Ccp A>B",
+      "d9 Hem A<B",
+      "d9 Ccp A>B",
+      "d9 Bn A<B"
+    ],
+    "other": "Report componentwise signed and absolute differences, X_Hem, five-phase wt%, all phase and elemental inventories, aqueous ratios, geometry, first crossings at actual accepted times, changes by common radial volume bins. Report Ccp−Bn reversals before quantitative differences. No single score. No extrapolation to unvisited days."
+  },
+  "classification": {
+    "NUMERICAL_PASS": "Verified reported checks in the stated window only",
+    "NUMERICAL_FAIL": "At least one mandatory numerical check failed",
+    "TREND_SUPPORTED": "Resolved direction agrees and the model response is not tiny; magnitude reported separately",
+    "TREND_PARTIALLY_SUPPORTED": "Same sign but unresolved observation or small model change",
+    "TREND_CONTRADICTED": "Resolved opposite sign or absent model change with a resolved observation",
+    "MECHANISM_UNRESOLVED": "Competing mechanisms, unresolved sign, or unstable discretization",
+    "SEMIQUANTITATIVE_SUPPORTED": "Requires independent bounds on parameter and discretization uncertainties",
+    "QUANTITATIVE_NOT_CALIBRATED": "No independent validation of absolute predictions",
+    "INSUFFICIENT_OBSERVATIONS": "Required endpoints absent or unavailable"
+  }
+}

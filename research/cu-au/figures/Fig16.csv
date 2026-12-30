@@ -1,0 +1,16 @@
+panel,plot,series,point,x_label,y_label,x,y
+a,1,Minimum Fe,1,Cu entry retained (%),Fe in Ccp + Bn (µmol),0.0,0.007072431086634463
+a,1,Minimum Fe,2,Cu entry retained (%),Fe in Ccp + Bn (µmol),46.19171936493034,0.7345905907337273
+a,1,Minimum Fe,3,Cu entry retained (%),Fe in Ccp + Bn (µmol),100.0,1.582069356183644
+a,2,Local ceiling,1,Cu entry retained (%),Fe in Ccp + Bn (µmol),0.0,0.7345905907337273
+a,2,Local ceiling,2,Cu entry retained (%),Fe in Ccp + Bn (µmol),46.19171936493034,0.7345905907337273
+a,2,Local ceiling,3,Cu entry retained (%),Fe in Ccp + Bn (µmol),100.0,0.7345905907337273
+a,3,Limit,1,Cu entry retained (%),Fe in Ccp + Bn (µmol),46.19171936493034,0.7345905907337273
+b,1,Keep pyrite,1,Cu entry retained (%),S entry retained (%),0.0,50.565583927654345
+b,1,Keep pyrite,2,Cu entry retained (%),S entry retained (%),46.19171936493034,82.91404895674408
+b,1,Keep pyrite,3,Cu entry retained (%),S entry retained (%),100.0,120.59645845199458
+b,2,Equal reduction,1,Cu entry retained (%),S entry retained (%),0.0,0.0
+b,2,Equal reduction,2,Cu entry retained (%),S entry retained (%),46.19171936493034,46.19171936493034
+b,2,Equal reduction,3,Cu entry retained (%),S entry retained (%),100.0,100.0
+b,3,At limit,1,Cu entry retained (%),S entry retained (%),46.19171936493034,46.19171936493034
+b,3,At limit,2,Cu entry retained (%),S entry retained (%),46.19171936493034,82.91404895674408

@@ -1,0 +1,34 @@
+{
+  "experiment_id": "Pyneral-v7-single-grain-local-stops-r1",
+  "scientific_question": "How much of the 3600 s versus 900 s response is recovered by resolving only the phase and morphology transitions in selected windows?",
+  "observation_source": "Numerical test only. The earlier four-shell M0 B single-grain trajectories are known. The outer Hem exhaustion, expansion, Ccp/Bn crossover and inner Hem exhaustion brackets motivate the chosen windows. No experimental fitting or holdout observations.",
+  "baseline_configuration": "one_trajectory.json",
+  "baseline_sha256": "b4375b61dee2cb72fb35adf7cc03b336a7a76e14a6e8f2580569d7ccaa2c513d",
+  "time_design_sha256": "0f6a066ed6dd2fce8cb132d289a92df478067cfe1cd2b286960bdea1befbefc2",
+  "baseline_template_sha256": "030967e35f34d364e0bb766a09460be3a999e4269570f82bed8c9500ebbb6a07",
+  "global_fine_template_sha256": "c9769aed19fe747e4e0e60e0b614834f0d833ed2409f2030743a0a08ee2f65e0",
+  "reference_grain_sha256": {
+    "oneM0B": "55cdcc4bfdcb4e3835f7fdaacd9a9ab8a6308784233b2d63f9b46a6ab25ece6a",
+    "oneQuarterB": "9606c089a24ebddeb9d145ab08f4e053b45577165683ca1d16cc3749d61a087e"
+  },
+  "changed_factor": "Add only the numerics.controller and numerics.windows_s below to oneM0B. Land at each endpoint and at increments in between. The internal adaptive step may be shorter. The global maximum remains 3600 s. A forced stop may change later trials outside a window.",
+  "numerical_configuration": {
+    "controller": "local_stops_v1",
+    "windows_s": [
+      {"start_s": 129600, "end_s": 172800, "spacing_s": 900},
+      {"start_s": 216000, "end_s": 302400, "spacing_s": 900},
+      {"start_s": 432000, "end_s": 475200, "spacing_s": 900}
+    ]
+  },
+  "engine_version": "Pyneral v7, serial PhreeqcRM 3.8.6, same shared ICDR, Thermoddem and project acetate extension",
+  "database_sha256": "91530960368980a452a7c890b24ed40822076fd445e62c286723615f73cf564f",
+  "fixed_parameters": "Explicit 50 um one-grain B M0, 4 shells, 240 C, 33 bar, initial porosity 0.20, chemistry, D, feed and release unchanged. Daily rolling checkpoints. v6_stepcons with 1e-6 and 1e-16 mol; 1e-12 mol particle closure, 100 nonlinear iterations, legacy transport audit and rm_cells_v1 rollback.",
+  "physical_assumptions": "Synthetic local equilibrium. No new physical source, transfer resistance or kinetic ceiling. No late parameter selection.",
+  "evaluation_metrics": [
+    "Original numerical and rollback controls. Daily direct restore at day 8. Same 12-atom, finite TAA and shell checks as oneM0B. Keep full and failed attempts distinct.",
+    "Require the original source set except the time scheduler in worker.py. Validate the complete unmodified accepted prefix before the first forced landing. No trial may step across a scheduled stop. Check both original daily and all requested local landings.",
+    "At 0 h, 1 h and each integer day through day 9 compare each variable and four common radial regions to both oneM0B and oneQuarterB. Check dominance signs, event brackets, reaction progress and S release. Report discrepancies individually. Do not treat 900 s as truth.",
+    "Compare work, accepted dt, cumulative drift and computational costs. No speedup or convergence criterion."
+  ],
+  "termination_conditions": "216 h or explicit rejection of an irrecoverable state or control. No change to any convergence or conservation test."
+}

@@ -1,0 +1,437 @@
+{
+  "gate": "24h",
+  "legacy": {
+    "hours": 24.0,
+    "step": 162,
+    "accepted": 162,
+    "rejected": 79,
+    "paired_rollbacks": 79,
+    "interrupt_sha256": "18fb32fbb1841622ce2101f2363b84179f9681a02a08c7aa3f8d59f178c1cf1a",
+    "source_hashes_verified": 63,
+    "wall_s": 1385.7004060999025,
+    "cpu_s": 918.609375,
+    "solves": 312,
+    "traces": 241,
+    "late_success": 23,
+    "false_reject": 0,
+    "triggered": {
+      "repeated_newton_failure": 9,
+      "infeasible_newton_prefix_48": 2
+    },
+    "matched_rejections": 11.0,
+    "rejection_causes": {
+      "max_iter": 29,
+      "transport": 50
+    },
+    "rejection_wall_by_cause_s": {
+      "max_iter": 1207.9125242233276,
+      "transport": 48.881452798843384
+    },
+    "rejection_wall_s": 1256.793977022171,
+    "flagged_call_wall_s": 399.6286805998534,
+    "rejection_time_share": 0.3179746942666989,
+    "audit": {
+      "step_conservation_v6": {
+        "peak": 0.9322225675360479,
+        "flags": 0
+      },
+      "step_conservation_regions_v6": {
+        "peak": 1.7154777977609736,
+        "flags": 1
+      },
+      "cumulative": {
+        "peak": 2.5002736630159084e-06,
+        "flagged_steps": 104
+      }
+    },
+    "initial_mol": {
+      "Ccp": 0.0,
+      "Bn": 0.0,
+      "Py": 0.0,
+      "Hem": 6.262093664638233e-05,
+      "Cu0": 0.0,
+      "Au0": 0.0
+    },
+    "final_mol": {
+      "Ccp": 0.0,
+      "Bn": 3.4974547208204033e-07,
+      "Py": 0.0,
+      "Hem": 6.242428420422063e-05,
+      "Cu0": 3.3626258144823463e-06,
+      "Au0": 2.6605042605044845e-08
+    },
+    "net_mol": {
+      "Ccp": 0.0,
+      "Bn": 3.4974547208204033e-07,
+      "Py": 0.0,
+      "Hem": -1.966524421616946e-07,
+      "Cu0": 3.3626258144823463e-06,
+      "Au0": 2.6605042605044845e-08
+    }
+  },
+  "guard": {
+    "hours": 24.0,
+    "step": 162,
+    "accepted": 162,
+    "rejected": 79,
+    "paired_rollbacks": 79,
+    "interrupt_sha256": "30454bf50be9f317c88cdf3ce22bb9db7aa15d457df987887cba9f61b311bedb",
+    "source_hashes_verified": 63,
+    "wall_s": 1251.7419332000427,
+    "cpu_s": 790.546875,
+    "solves": 312,
+    "traces": 241,
+    "late_success": 23,
+    "false_reject": 0,
+    "triggered": {
+      "repeated_newton_failure": 9,
+      "infeasible_newton_prefix_48": 2
+    },
+    "matched_rejections": 11.0,
+    "rejection_causes": {
+      "max_iter": 18,
+      "early": 11,
+      "transport": 50
+    },
+    "rejection_wall_by_cause_s": {
+      "max_iter": 827.725240945816,
+      "early": 263.05234599113464,
+      "transport": 41.39445233345032
+    },
+    "rejection_wall_s": 1132.172039270401,
+    "flagged_call_wall_s": 262.99327620025724,
+    "rejection_time_share": 0.23229091258050893,
+    "audit": {
+      "step_conservation_v6": {
+        "peak": 0.9322225675360479,
+        "flags": 0
+      },
+      "step_conservation_regions_v6": {
+        "peak": 1.7154777977609736,
+        "flags": 1
+      },
+      "cumulative": {
+        "peak": 2.5002736630159084e-06,
+        "flagged_steps": 104
+      }
+    },
+    "initial_mol": {
+      "Ccp": 0.0,
+      "Bn": 0.0,
+      "Py": 0.0,
+      "Hem": 6.262093664638233e-05,
+      "Cu0": 0.0,
+      "Au0": 0.0
+    },
+    "final_mol": {
+      "Ccp": 0.0,
+      "Bn": 3.4974547208204033e-07,
+      "Py": 0.0,
+      "Hem": 6.242428420422063e-05,
+      "Cu0": 3.3626258144823463e-06,
+      "Au0": 2.6605042605044845e-08
+    },
+    "net_mol": {
+      "Ccp": 0.0,
+      "Bn": 3.4974547208204033e-07,
+      "Py": 0.0,
+      "Hem": -1.966524421616946e-07,
+      "Cu0": 3.3626258144823463e-06,
+      "Au0": 2.6605042605044845e-08
+    }
+  },
+  "matched_solves": true,
+  "wall_fraction_saved": 0.09667203120542489,
+  "cpu_fraction_saved": 0.13940909322855544,
+  "scientific_tests": [
+    {
+      "phase": "Ccp",
+      "element": "Cu",
+      "legacy_mol": 0.0,
+      "guard_mol": 0.0,
+      "allowed_mol": 0.0,
+      "passed": true
+    },
+    {
+      "phase": "Ccp",
+      "element": "Fe",
+      "legacy_mol": 0.0,
+      "guard_mol": 0.0,
+      "allowed_mol": 0.0,
+      "passed": true
+    },
+    {
+      "phase": "Bn",
+      "element": "Cu",
+      "legacy_mol": 1.7487273604102016e-06,
+      "guard_mol": 1.7487273604102016e-06,
+      "allowed_mol": 8.743636802051008e-08,
+      "passed": true
+    },
+    {
+      "phase": "Bn",
+      "element": "Fe",
+      "legacy_mol": 3.4974547208204033e-07,
+      "guard_mol": 3.4974547208204033e-07,
+      "allowed_mol": 2e-08,
+      "passed": true
+    },
+    {
+      "phase": "Py",
+      "element": "Fe",
+      "legacy_mol": 0.0,
+      "guard_mol": 0.0,
+      "allowed_mol": 0.0,
+      "passed": true
+    },
+    {
+      "phase": "Hem",
+      "element": "Fe",
+      "legacy_mol": -3.933048843233892e-07,
+      "guard_mol": -3.933048843233892e-07,
+      "allowed_mol": 2e-08,
+      "passed": true
+    },
+    {
+      "phase": "Cu0",
+      "element": "Cu",
+      "legacy_mol": 3.3626258144823463e-06,
+      "guard_mol": 3.3626258144823463e-06,
+      "allowed_mol": 1.6813129072411733e-07,
+      "passed": true
+    },
+    {
+      "phase": "Au0",
+      "element": "Au",
+      "legacy_mol": 2.6605042605044845e-08,
+      "guard_mol": 2.6605042605044845e-08,
+      "allowed_mol": 1.3302521302522423e-09,
+      "passed": true
+    }
+  ],
+  "legacy_flags": [
+    {
+      "t": 5058.0,
+      "dt": 1800.0,
+      "presolve": true,
+      "success": false,
+      "wall_s": 6.923389399889857,
+      "cpu_s": 6.875,
+      "iteration": 35,
+      "reason": "repeated_newton_failure"
+    },
+    {
+      "t": 5058.0,
+      "dt": 900.0,
+      "presolve": true,
+      "success": false,
+      "wall_s": 9.80144580011256,
+      "cpu_s": 9.734375,
+      "iteration": 30,
+      "reason": "repeated_newton_failure"
+    },
+    {
+      "t": 5058.0,
+      "dt": 450.0,
+      "presolve": true,
+      "success": false,
+      "wall_s": 44.795935299945995,
+      "cpu_s": 43.65625,
+      "iteration": 32,
+      "reason": "repeated_newton_failure"
+    },
+    {
+      "t": 5448.7265625,
+      "dt": 210.195,
+      "presolve": false,
+      "success": false,
+      "wall_s": 126.29205109993927,
+      "cpu_s": 19.734375,
+      "iteration": 78,
+      "reason": "repeated_newton_failure"
+    },
+    {
+      "t": 5501.2753125,
+      "dt": 78.823125,
+      "presolve": false,
+      "success": false,
+      "wall_s": 89.39196770009585,
+      "cpu_s": 39.390625,
+      "iteration": 48,
+      "reason": "infeasible_newton_prefix_48"
+    },
+    {
+      "t": 5723.433363867187,
+      "dt": 60.31853427832032,
+      "presolve": true,
+      "success": false,
+      "wall_s": 25.971241499995813,
+      "cpu_s": 25.5625,
+      "iteration": 48,
+      "reason": "infeasible_newton_prefix_48"
+    },
+    {
+      "t": 5985.023254563955,
+      "dt": 32.89032196240604,
+      "presolve": true,
+      "success": false,
+      "wall_s": 7.157711499836296,
+      "cpu_s": 7.03125,
+      "iteration": 35,
+      "reason": "repeated_newton_failure"
+    },
+    {
+      "t": 6118.886864950946,
+      "dt": 26.641160789548895,
+      "presolve": false,
+      "success": false,
+      "wall_s": 22.39770600013435,
+      "cpu_s": 22.0625,
+      "iteration": 59,
+      "reason": "repeated_newton_failure"
+    },
+    {
+      "t": 6204.544690672288,
+      "dt": 26.099492708375784,
+      "presolve": false,
+      "success": false,
+      "wall_s": 25.44394929986447,
+      "cpu_s": 24.5625,
+      "iteration": 59,
+      "reason": "repeated_newton_failure"
+    },
+    {
+      "t": 6275.241691546102,
+      "dt": 27.747023185592006,
+      "presolve": false,
+      "success": false,
+      "wall_s": 35.40664050006308,
+      "cpu_s": 34.6875,
+      "iteration": 48,
+      "reason": "repeated_newton_failure"
+    },
+    {
+      "t": 9471.06276842104,
+      "dt": 2138.553722040915,
+      "presolve": false,
+      "success": false,
+      "wall_s": 6.04664249997586,
+      "cpu_s": 5.9375,
+      "iteration": 35,
+      "reason": "repeated_newton_failure"
+    }
+  ],
+  "guard_flags": [
+    {
+      "t": 5058.0,
+      "dt": 1800.0,
+      "presolve": true,
+      "success": false,
+      "wall_s": 2.247405500151217,
+      "cpu_s": 2.234375,
+      "iteration": 35,
+      "reason": "repeated_newton_failure"
+    },
+    {
+      "t": 5058.0,
+      "dt": 900.0,
+      "presolve": true,
+      "success": false,
+      "wall_s": 2.6301602001767606,
+      "cpu_s": 2.5625,
+      "iteration": 30,
+      "reason": "repeated_newton_failure"
+    },
+    {
+      "t": 5058.0,
+      "dt": 450.0,
+      "presolve": true,
+      "success": false,
+      "wall_s": 12.904860300011933,
+      "cpu_s": 12.6875,
+      "iteration": 32,
+      "reason": "repeated_newton_failure"
+    },
+    {
+      "t": 5448.7265625,
+      "dt": 210.195,
+      "presolve": false,
+      "success": false,
+      "wall_s": 15.007045699981973,
+      "cpu_s": 14.5,
+      "iteration": 78,
+      "reason": "repeated_newton_failure"
+    },
+    {
+      "t": 5501.2753125,
+      "dt": 78.823125,
+      "presolve": false,
+      "success": false,
+      "wall_s": 170.92289939988405,
+      "cpu_s": 20.015625,
+      "iteration": 48,
+      "reason": "infeasible_newton_prefix_48"
+    },
+    {
+      "t": 5723.433363867187,
+      "dt": 60.31853427832032,
+      "presolve": true,
+      "success": false,
+      "wall_s": 12.181819699937478,
+      "cpu_s": 11.84375,
+      "iteration": 48,
+      "reason": "infeasible_newton_prefix_48"
+    },
+    {
+      "t": 5985.023254563955,
+      "dt": 32.89032196240604,
+      "presolve": true,
+      "success": false,
+      "wall_s": 2.3495573999825865,
+      "cpu_s": 2.203125,
+      "iteration": 35,
+      "reason": "repeated_newton_failure"
+    },
+    {
+      "t": 6118.886864950946,
+      "dt": 26.641160789548895,
+      "presolve": false,
+      "success": false,
+      "wall_s": 13.714837100123987,
+      "cpu_s": 13.28125,
+      "iteration": 59,
+      "reason": "repeated_newton_failure"
+    },
+    {
+      "t": 6204.544690672288,
+      "dt": 26.099492708375784,
+      "presolve": false,
+      "success": false,
+      "wall_s": 14.6190866001416,
+      "cpu_s": 14.28125,
+      "iteration": 59,
+      "reason": "repeated_newton_failure"
+    },
+    {
+      "t": 6275.241691546102,
+      "dt": 27.747023185592006,
+      "presolve": false,
+      "success": false,
+      "wall_s": 14.096180599881336,
+      "cpu_s": 13.828125,
+      "iteration": 48,
+      "reason": "repeated_newton_failure"
+    },
+    {
+      "t": 9471.06276842104,
+      "dt": 2138.553722040915,
+      "presolve": false,
+      "success": false,
+      "wall_s": 2.319423699984327,
+      "cpu_s": 2.3125,
+      "iteration": 35,
+      "reason": "repeated_newton_failure"
+    }
+  ],
+  "thresholds_met": false
+}

@@ -1,0 +1,35 @@
+cmake_minimum_required(VERSION 3.18)
+project(PyneralStudyNative LANGUAGES CXX)
+
+# Study-only driver. icdr/CMakeLists.txt is the unchanged recorded input.
+set(CMAKE_CXX_STANDARD 14)
+set(CMAKE_CXX_STANDARD_REQUIRED ON)
+add_subdirectory(icdr)
+
+option(PYNERAL_RM_BRIDGES "Build the three Windows x64 worker bridges" OFF)
+if(PYNERAL_RM_BRIDGES)
+  if(NOT MSVC OR NOT CMAKE_SIZEOF_VOID_P EQUAL 8)
+    message(FATAL_ERROR "Bridge ABI requires MSVC x64")
+  endif()
+  set(RM_SOURCE_DIR "" CACHE PATH "Extracted PhreeqcRM 3.8.6 source root")
+  set(RM_BINARY_DIR "" CACHE PATH "Corresponding CMake binary directory")
+  set(RM_IMPORT_LIBRARY "" CACHE FILEPATH "Matching Release x64 PhreeqcRM.lib")
+  if(NOT EXISTS "${RM_BINARY_DIR}/irm_dll_export.h" OR
+     NOT EXISTS "${RM_SOURCE_DIR}/src/PhreeqcRM.h" OR NOT EXISTS "${RM_IMPORT_LIBRARY}")
+    message(FATAL_ERROR "Set RM_SOURCE_DIR, RM_BINARY_DIR and RM_IMPORT_LIBRARY")
+  endif()
+  add_library(selected_output_bridge SHARED performance/selected_output_bridge.cpp)
+  target_compile_features(selected_output_bridge PRIVATE cxx_std_17)
+  target_compile_options(selected_output_bridge PRIVATE /EHsc /utf-8 /W4)
+  set(ipq "${RM_SOURCE_DIR}/src/IPhreeqcPhast/IPhreeqc")
+  foreach(name IN ITEMS rm_cell_checkpoint rm_basis_order)
+    add_library(${name} SHARED performance/${name}.cpp)
+    target_compile_features(${name} PRIVATE cxx_std_17)
+    target_compile_definitions(${name} PRIVATE USE_OPENMP USE_PHRQ_ALLOC)
+    target_compile_options(${name} PRIVATE /EHsc /openmp)
+    target_include_directories(${name} PRIVATE
+      "${RM_BINARY_DIR}" "${RM_SOURCE_DIR}/src" "${RM_SOURCE_DIR}/src/IPhreeqcPhast"
+      "${ipq}" "${ipq}/phreeqcpp" "${ipq}/phreeqcpp/common" "${ipq}/phreeqcpp/PhreeqcKeywords")
+    target_link_libraries(${name} PRIVATE "${RM_IMPORT_LIBRARY}")
+  endforeach()
+endif()

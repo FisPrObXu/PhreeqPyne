@@ -1,0 +1,3 @@
+﻿series,temperature_C,pH_calculated,thioacetamide_mol_L,NaCl_mol_L,CuCl_mol_L,Na2HPO4_mol_L,NaOH_mol_L,CH3COOH_mol_L,CH3COONa_mol_L
+A,240,4.32,0.315,1.0,0.0316,0.0,0.0,0.166,0.0343
+B,240,6.21,0.315,1.0,0.0316,0.15,0.024,0.0,0.0

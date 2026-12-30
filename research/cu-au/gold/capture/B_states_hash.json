@@ -1,0 +1,22 @@
+[
+  {
+    "time_s": 0.0,
+    "stage": "t0",
+    "sha256": "8eacf10735a390e8a6b1bb4995a818005e6b7497e0ce607ce252856686024303"
+  },
+  {
+    "time_s": 0.0,
+    "stage": "accepted",
+    "sha256": "8eacf10735a390e8a6b1bb4995a818005e6b7497e0ce607ce252856686024303"
+  },
+  {
+    "time_s": 1200.0,
+    "stage": "accepted",
+    "sha256": "ec419700bebd582d7b4bc47c4ccebebe04e9d89c3d92d0e2ad20aea86750d99b"
+  },
+  {
+    "time_s": 2400.0,
+    "stage": "accepted",
+    "sha256": "8393a4451922fe6a6d3db303f2a4e7c92c598d61a0297d1181d33d1c3f286cf9"
+  }
+]

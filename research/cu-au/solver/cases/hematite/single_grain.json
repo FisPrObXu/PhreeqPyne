@@ -1,0 +1,131 @@
+{
+  "schema_version": "stage10_p4_taa_release_v2",
+  "numerics": {
+    "profile": "v6_stepcons",
+    "overrides": {
+      "solver_dt_max_s": 3600
+    }
+  },
+  "series": [
+    "B"
+  ],
+  "particle": {
+    "sieve": "one_hematite_grain",
+    "n_shells": 4,
+    "mesh_power": 1.0,
+    "porosity": 0.2,
+    "density_kg_L": 1.05,
+    "representative_grain_id_template": "{series}_rep_{sieve}"
+  },
+  "chemistry": {
+    "taa_scenario": "none",
+    "diffusivity_factor": 0.001,
+    "bulk_phases": false,
+    "temperature_C": 240.0,
+    "pressure_bar": 33.0,
+    "pH_charge_mode": true
+  },
+  "moving_boundary": {
+    "enabled": true,
+    "porosity_min": 0.01,
+    "porosity_diffusivity_exponent": 0.0,
+    "closure_tol_per_particle": 1e-12,
+    "cap_noise_rtol": 1e-06
+  },
+  "schedule": {
+    "warmup_first_s": 3600.0,
+    "warmup_second_s": 82800.0,
+    "daily_step_s": 86400.0,
+    "end_day": 20,
+    "checkpoint_days": [
+      0,
+      4,
+      6,
+      9,
+      15,
+      20
+    ],
+    "landmark_days": [
+      4,
+      9,
+      15,
+      20
+    ],
+    "substep_on_rejection": true,
+    "max_substep_depth": 8
+  },
+  "solver": {
+    "type": "stage07_n2_tight_hybrid_box_warm_v6",
+    "tol": 1e-05,
+    "max_iter": 100,
+    "eps_rel": 1e-06,
+    "box_step": 1.0,
+    "warm_divisor": 2.0,
+    "warm_depth": 2
+  },
+  "outputs": {
+    "profile_days": [
+      0,
+      4,
+      9,
+      15,
+      20
+    ]
+  },
+  "release": {
+    "enabled": true,
+    "law": "first_order",
+    "f0": 0.001,
+    "t_half_h": 240.0,
+    "t_half_d": 10.0,
+    "release_residual_tol_mol_batch": 1e-09,
+    "label": "p4s_fo_t10d_f0001",
+    "note": "f(t)=f0+(1-f0)*(1-exp(-ln2 t/t_half)); f(0)=f0 injected at t=0 by Stage5Vessel.__init__; remaining dynamic release injected per step; synthetic scenario, not a measured hydrolysis rate",
+    "max_release_fraction_increment": 1.0
+  },
+  "rate_control": {
+    "enabled": true,
+    "schema_version": "stage10_hem_v2_rate_control_v3",
+    "k0_mol_m2_s": 1.6e-07,
+    "area_roughness": 1.0,
+    "pH_exponent": 0.0,
+    "pH_ref": 5.0,
+    "local_conversion": {
+      "enabled": false,
+      "x_star": 0.5,
+      "exponent": 1.0
+    },
+    "local_diffusion": {
+      "enabled": false,
+      "D_layer_m2_s": 1e-15,
+      "c_ref_mol_m3": 1.0
+    },
+    "label": "single_grain",
+    "note": "Uncalibrated M1 rate and A0 area. Input rate is held fixed when varying temperature.",
+    "area_model": "A0"
+  },
+  "description": "One explicit hematite sphere with a finite liquid. Synthetic B loading scaled by the initial population. The series is an output label only.",
+  "execution": {
+    "rollback": "rm_cells_v1",
+    "nonlinear": "legacy"
+  },
+  "single_grain": {
+    "schema": "single_hematite_v1",
+    "parent": "Hematite",
+    "synthetic": true,
+    "initial_radius_um": 50.0,
+    "liquid_volume_uL": 1.806708991128466,
+    "initial_pH_guess": 6.21,
+    "feed_mol": {
+      "thioacetamide": 5.552325192248456e-07,
+      "NaCl": 1.762642918174113e-06,
+      "CuCl": 5.5699516214301976e-08,
+      "Na2HPO4": 2.6439643772611693e-07,
+      "NaOH": 4.230343003617871e-08,
+      "CH3COOH": 0.0,
+      "CH3COONa": 0.0,
+      "KAuCl4": 2.237231259772085e-10
+    },
+    "source": "Pyneral M1 m4. Packaged loading.csv B 8_plus_stock liquid and anhydrous feed divided by 4538.639061555951, initial pH guess from recipes.csv. Synthetic, uncalibrated."
+  }
+}

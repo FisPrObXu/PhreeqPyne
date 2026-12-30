@@ -1,0 +1,15 @@
+{
+  "controls": {
+    "solver_rtol": 2e-14,
+    "linear_iteration_cap": 1200,
+    "original_transport_scaled_residual_max": 1e-09,
+    "local_element_rtol": 1e-06,
+    "local_water_mol_per_kg": 1e-09,
+    "global_element_residual_max": 2e-08,
+    "cumulative_charge_rtol": 1e-08,
+    "storage_water_rtol": 2e-11,
+    "max_rejections": 10,
+    "reject_factor": 0.5,
+    "growth_factor": 2.0
+  }
+}

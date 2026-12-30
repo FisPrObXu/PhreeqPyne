@@ -1,0 +1,33 @@
+{
+  "channels": [
+    "Na",
+    "Cl",
+    "K",
+    "P",
+    "Cu",
+    "Fe",
+    "S",
+    "Au",
+    "H",
+    "O",
+    "charge_positive",
+    "charge_negative",
+    "water",
+    "N",
+    "Acetate"
+  ],
+  "active": [
+    4,
+    5,
+    6,
+    7,
+    9
+  ],
+  "engine_knobs": {
+    "convergence_tolerance": 1e-06,
+    "iterations": 100
+  },
+  "db": "PHREEQC_ThermoddemV1.10_15Dec2020.dat",
+  "rm_dll": "PhreeqcRM.dll",
+  "mode": "persistent"
+}

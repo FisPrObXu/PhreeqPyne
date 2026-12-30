@@ -1,0 +1,33 @@
+panel,plot,series,point,x_label,y_label,x,y
+a,1,A Cu,1,Material grid at 24 h,Rim inventory (µmol),0.91,3.2012211524928573
+a,1,A Cu,2,Material grid at 24 h,Rim inventory (µmol),1.91,3.197494468227558
+a,1,A Cu,3,Material grid at 24 h,Rim inventory (µmol),2.91,3.2663899194199146
+a,1,A Cu,4,Material grid at 24 h,Rim inventory (µmol),3.91,3.2664075509853348
+a,1,A Cu,5,Material grid at 24 h,Rim inventory (µmol),4.91,3.2660105997998303
+a,2,A Fe,1,Material grid at 24 h,Rim inventory (µmol),0.91,2.8860629235780064
+a,2,A Fe,2,Material grid at 24 h,Rim inventory (µmol),1.91,1.6456115201383883
+a,2,A Fe,3,Material grid at 24 h,Rim inventory (µmol),2.91,1.6802707457848
+a,2,A Fe,4,Material grid at 24 h,Rim inventory (µmol),3.91,1.6806314035026493
+a,2,A Fe,5,Material grid at 24 h,Rim inventory (µmol),4.91,1.6800493163098293
+a,3,B Cu,1,Material grid at 24 h,Rim inventory (µmol),1.09,3.20059051191937
+a,3,B Cu,2,Material grid at 24 h,Rim inventory (µmol),2.09,3.196344048102843
+a,3,B Cu,3,Material grid at 24 h,Rim inventory (µmol),3.09,3.2652535836397543
+a,3,B Cu,4,Material grid at 24 h,Rim inventory (µmol),4.09,3.2652704929095506
+a,3,B Cu,5,Material grid at 24 h,Rim inventory (µmol),5.09,3.264745328612388
+a,4,B Fe,1,Material grid at 24 h,Rim inventory (µmol),1.09,1.2417061125662046
+a,4,B Fe,2,Material grid at 24 h,Rim inventory (µmol),2.09,0.7083730581901919
+a,4,B Fe,3,Material grid at 24 h,Rim inventory (µmol),3.09,0.7230498497688239
+a,4,B Fe,4,Material grid at 24 h,Rim inventory (µmol),4.09,0.7229847208559247
+a,4,B Fe,5,Material grid at 24 h,Rim inventory (µmol),5.09,0.7230975891735871
+b,1,Equal mass,1,Material grid at 24 h,Ccp in Ccp + Bn (wt%),0.5,50.0
+b,1,Equal mass,2,Material grid at 24 h,Ccp in Ccp + Bn (wt%),5.5,50.0
+b,2,A,1,Material grid at 24 h,Ccp in Ccp + Bn (wt%),0.91,92.88798938423761
+b,2,A,2,Material grid at 24 h,Ccp in Ccp + Bn (wt%),1.91,54.46026932591402
+b,2,A,3,Material grid at 24 h,Ccp in Ccp + Bn (wt%),2.91,54.42203721130524
+b,2,A,4,Material grid at 24 h,Ccp in Ccp + Bn (wt%),3.91,54.43831811017717
+b,2,A,5,Material grid at 24 h,Ccp in Ccp + Bn (wt%),4.91,54.43357204210053
+b,3,B,1,Material grid at 24 h,Ccp in Ccp + Bn (wt%),1.09,36.16728294072096
+b,3,B,2,Material grid at 24 h,Ccp in Ccp + Bn (wt%),2.09,5.43297151787974
+b,3,B,3,Material grid at 24 h,Ccp in Ccp + Bn (wt%),3.09,5.380046574592109
+b,3,B,4,Material grid at 24 h,Ccp in Ccp + Bn (wt%),4.09,5.377940273557379
+b,3,B,5,Material grid at 24 h,Ccp in Ccp + Bn (wt%),5.09,5.427856627130236

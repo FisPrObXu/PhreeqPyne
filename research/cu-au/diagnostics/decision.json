@@ -1,0 +1,16 @@
+{
+  "passed": true,
+  "cases": [
+    "H04A",
+    "H08A",
+    "H16A",
+    "C04A",
+    "C08A",
+    "H04B",
+    "H08B",
+    "H16B",
+    "T08A",
+    "T08B"
+  ],
+  "code_sha256": "16b14764c546cc3972c3cf7e5855ffd39826a7943b6efa62b8cd13f090e7f6d6"
+}

@@ -1,0 +1,9 @@
+# Use the original time window. Resume the final hour in a new worker directory.
+ICDR
+    -config single_grain.json
+    -series B
+    -hours 2
+    -interval_s 3600
+    -resume_dir grain
+    -output continued
+END

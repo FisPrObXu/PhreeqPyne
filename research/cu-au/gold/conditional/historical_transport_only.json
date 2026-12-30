@@ -1,0 +1,16 @@
+{
+  "n": 940,
+  "valid": 940,
+  "status": {
+    "ok": 940
+  },
+  "high": 940,
+  "above1_and_next_faster": 6,
+  "minimum": 1.6563682170690726,
+  "median": 2.8334386206506075,
+  "maximum": 3.6443018158056653,
+  "max_gap_charge_eq": 7.993361585591555e-36,
+  "max_transport_fraction": 3.1350540230535063e-10,
+  "max_nonactive_check_fraction": 1.4540713111680161e-05,
+  "max_relative_error": 4.3544306848419817e-16
+}
